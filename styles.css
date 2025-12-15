@@ -1,0 +1,526 @@
+@import url('https://fonts.googleapis.com/css2?family=VT323&family=Silkscreen:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'VT323', monospace;
+    background: linear-gradient(180deg, #0a0a2e 0%, #1a1a4e 50%, #2a1a4e 100%);
+    min-height: 100vh;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* Scanlines effect */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: repeating-linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.15),
+        rgba(0, 0, 0, 0.15) 1px,
+        transparent 1px,
+        transparent 2px
+    );
+    pointer-events: none;
+    z-index: 1000;
+}
+
+/* CRT glow effect */
+body::after {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(ellipse at center, transparent 0%, rgba(0,0,0,0.3) 100%);
+    pointer-events: none;
+    z-index: 999;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+h1 {
+    text-align: center;
+    font-family: 'Silkscreen', cursive;
+    font-size: 2.2em;
+    margin-bottom: 30px;
+    text-shadow:
+        0 0 10px #ff00ff,
+        0 0 20px #ff00ff,
+        0 0 30px #ff00ff,
+        0 0 40px #ff00ff;
+    animation: flicker 0.15s infinite alternate;
+    color: #ff00ff;
+    letter-spacing: 2px;
+}
+
+/* Animations */
+@keyframes flicker {
+    0% { opacity: 0.97; }
+    100% { opacity: 1; }
+}
+
+@keyframes blink {
+    0%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0; }
+}
+
+@keyframes rainbow {
+    0% { color: #ff0000; text-shadow: 0 0 10px #ff0000; }
+    16% { color: #ff8800; text-shadow: 0 0 10px #ff8800; }
+    33% { color: #ffff00; text-shadow: 0 0 10px #ffff00; }
+    50% { color: #00ff00; text-shadow: 0 0 10px #00ff00; }
+    66% { color: #00ffff; text-shadow: 0 0 10px #00ffff; }
+    83% { color: #ff00ff; text-shadow: 0 0 10px #ff00ff; }
+    100% { color: #ff0000; text-shadow: 0 0 10px #ff0000; }
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+@keyframes twinkle {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 1; }
+}
+
+/* Screen management */
+.screen {
+    display: none;
+    animation: fadeIn 0.3s ease-in;
+}
+
+.screen.active {
+    display: block;
+}
+
+/* Menu styles */
+.menu-box {
+    background: linear-gradient(180deg, #1a0a3e 0%, #0a0a1e 100%);
+    border: 4px solid #00ffff;
+    border-radius: 0;
+    padding: 30px;
+    margin: 20px auto;
+    box-shadow:
+        0 0 20px #00ffff,
+        inset 0 0 20px rgba(0, 255, 255, 0.1);
+    max-width: 600px;
+}
+
+.menu-title {
+    text-align: center;
+    font-family: 'Silkscreen', cursive;
+    color: #00ffff;
+    font-size: 1.3em;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px #00ffff;
+}
+
+.menu-option {
+    background: linear-gradient(90deg, #2a1a5e, #1a0a3e);
+    border: 2px solid #ff00ff;
+    color: #fff;
+    padding: 15px 25px;
+    margin: 10px 0;
+    cursor: pointer;
+    font-family: 'VT323', monospace;
+    font-size: 1.5em;
+    width: 100%;
+    text-align: left;
+    transition: all 0.1s;
+    position: relative;
+}
+
+.menu-option:hover {
+    background: linear-gradient(90deg, #ff00ff, #aa00aa);
+    border-color: #fff;
+    transform: translateX(10px);
+    box-shadow: 0 0 20px #ff00ff;
+}
+
+.menu-option::before {
+    content: "► ";
+    opacity: 0;
+    transition: opacity 0.1s;
+}
+
+.menu-option:hover::before {
+    opacity: 1;
+}
+
+/* Difficulty selector */
+.difficulty-selector {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.diff-btn {
+    background: #1a0a3e;
+    border: 2px solid #ffff00;
+    color: #ffff00;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-family: 'VT323', monospace;
+    font-size: 1.4em;
+    transition: all 0.1s;
+}
+
+.diff-btn:hover, .diff-btn.active {
+    background: #ffff00;
+    color: #000;
+    box-shadow: 0 0 15px #ffff00;
+}
+
+/* Bird image */
+.bird-image-container {
+    background: #000;
+    border: 4px solid #00ff00;
+    padding: 10px;
+    margin: 20px auto;
+    max-width: 500px;
+    box-shadow:
+        0 0 30px #00ff00,
+        inset 0 0 10px rgba(0, 255, 0, 0.2);
+}
+
+.bird-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    image-rendering: auto;
+}
+
+/* Question info bar */
+.question-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.question-counter {
+    color: #00ffff;
+    font-size: 1.5em;
+    text-shadow: 0 0 5px #00ffff;
+}
+
+.timer {
+    color: #ff0000;
+    font-size: 1.8em;
+    text-shadow: 0 0 10px #ff0000;
+    animation: pulse 1s infinite;
+}
+
+.score-display {
+    color: #ffff00;
+    font-size: 1.5em;
+    text-shadow: 0 0 5px #ffff00;
+}
+
+/* Answer options */
+.options-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.option-btn {
+    background: linear-gradient(180deg, #2a1a5e 0%, #1a0a3e 100%);
+    border: 3px solid #00ffff;
+    color: #fff;
+    padding: 18px;
+    cursor: pointer;
+    font-family: 'VT323', monospace;
+    font-size: 1.6em;
+    transition: all 0.1s;
+    text-align: center;
+}
+
+.option-btn:hover:not(:disabled) {
+    background: linear-gradient(180deg, #00ffff 0%, #008888 100%);
+    color: #000;
+    box-shadow: 0 0 20px #00ffff;
+}
+
+.option-btn.correct {
+    background: linear-gradient(180deg, #00ff00 0%, #008800 100%);
+    border-color: #00ff00;
+    color: #000;
+    animation: pulse 0.3s;
+}
+
+.option-btn.wrong {
+    background: linear-gradient(180deg, #ff0000 0%, #880000 100%);
+    border-color: #ff0000;
+    color: #fff;
+}
+
+/* Text input */
+.text-input-container {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.text-input {
+    background: #0a0a1e;
+    border: 3px solid #ff00ff;
+    color: #ff00ff;
+    padding: 15px 20px;
+    font-family: 'VT323', monospace;
+    font-size: 1.8em;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    outline: none;
+}
+
+.text-input:focus {
+    border-color: #fff;
+    box-shadow: 0 0 20px #ff00ff;
+}
+
+.submit-btn {
+    background: linear-gradient(180deg, #ff00ff 0%, #aa00aa 100%);
+    border: 3px solid #fff;
+    color: #fff;
+    padding: 15px 40px;
+    cursor: pointer;
+    font-family: 'VT323', monospace;
+    font-size: 1.6em;
+    margin-top: 15px;
+    transition: all 0.1s;
+}
+
+.submit-btn:hover {
+    background: linear-gradient(180deg, #fff 0%, #ffaaff 100%);
+    color: #000;
+    box-shadow: 0 0 30px #ff00ff;
+}
+
+/* Feedback */
+.feedback {
+    text-align: center;
+    padding: 20px;
+    margin: 20px 0;
+    font-size: 1.8em;
+    display: none;
+}
+
+.feedback.correct {
+    display: block;
+    color: #00ff00;
+    text-shadow: 0 0 20px #00ff00;
+    animation: rainbow 2s linear infinite;
+}
+
+.feedback.wrong {
+    display: block;
+    color: #ff0000;
+    text-shadow: 0 0 20px #ff0000;
+}
+
+/* Next button */
+.next-btn {
+    background: linear-gradient(180deg, #ffff00 0%, #aaaa00 100%);
+    border: 3px solid #fff;
+    color: #000;
+    padding: 15px 30px;
+    cursor: pointer;
+    font-family: 'VT323', monospace;
+    font-size: 1.6em;
+    display: none;
+    margin: 20px auto;
+}
+
+.next-btn.visible {
+    display: block;
+}
+
+.next-btn:hover {
+    box-shadow: 0 0 30px #ffff00;
+    transform: scale(1.05);
+}
+
+/* Results */
+.results-box {
+    background: linear-gradient(180deg, #1a0a3e 0%, #0a0a1e 100%);
+    border: 4px solid #ffff00;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 0 40px #ffff00;
+}
+
+.final-score {
+    font-family: 'Silkscreen', cursive;
+    font-size: 4em;
+    color: #ffff00;
+    text-shadow: 0 0 30px #ffff00;
+    margin: 20px 0;
+    animation: rainbow 3s linear infinite;
+}
+
+.stats {
+    color: #00ffff;
+    font-size: 1.4em;
+    line-height: 2;
+    margin: 20px 0;
+}
+
+/* Highscore */
+.highscore-container {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 2px solid #ff00ff;
+}
+
+.highscore-title {
+    font-family: 'Silkscreen', cursive;
+    color: #ff00ff;
+    font-size: 1.2em;
+    margin-bottom: 15px;
+    text-shadow: 0 0 10px #ff00ff;
+}
+
+.highscore-list {
+    list-style: none;
+    font-size: 1.3em;
+    color: #fff;
+}
+
+.highscore-list li {
+    padding: 8px;
+    margin: 5px 0;
+    background: rgba(255, 0, 255, 0.1);
+    border: 1px solid #ff00ff;
+    display: flex;
+    justify-content: space-between;
+}
+
+.highscore-list li.new-score {
+    background: rgba(255, 255, 0, 0.2);
+    border-color: #ffff00;
+    animation: pulse 0.5s infinite;
+}
+
+.rank {
+    color: #ffff00;
+}
+
+/* Name input */
+.name-input-container {
+    margin: 20px 0;
+    display: none;
+}
+
+.name-input-container.visible {
+    display: block;
+}
+
+/* Decorations */
+.pixel-decoration {
+    position: fixed;
+    font-size: 2em;
+    opacity: 0.3;
+    pointer-events: none;
+    animation: float 5s ease-in-out infinite;
+}
+
+/* Stars background */
+.stars {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.star {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: #fff;
+    animation: twinkle 2s infinite;
+}
+
+/* Badges */
+.question-type-badge {
+    display: inline-block;
+    padding: 8px 15px;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.question-type-badge.multiple {
+    background: #00ffff;
+    color: #000;
+}
+
+.question-type-badge.text {
+    background: #ff00ff;
+    color: #fff;
+}
+
+.difficulty-badge.easy {
+    background: #00ff00;
+    color: #000;
+}
+
+.difficulty-badge.medium {
+    background: #ffff00;
+    color: #000;
+}
+
+.difficulty-badge.hard {
+    background: #ff0000;
+    color: #fff;
+}
+
+.mode-description {
+    font-size: 0.9em;
+    color: #aaa;
+    margin-top: 5px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    h1 { font-size: 1.5em; }
+    .options-container { grid-template-columns: 1fr; }
+    .menu-box { padding: 15px; margin: 10px; }
+    .option-btn { font-size: 1.3em; padding: 12px; }
+    .difficulty-selector { flex-direction: column; align-items: center; }
+}

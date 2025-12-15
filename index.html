@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐦 FÅGELQUIZ 🐦 - Retro Edition</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="stars" id="stars"></div>
+
+    <div class="container">
+        <h1>🐦 FÅGELQUIZ 🐦</h1>
+
+        <!-- Start Screen -->
+        <div class="screen active" id="start-screen">
+            <div class="menu-box">
+                <div class="menu-title">═══ VÄLJ SPELLÄGE ═══</div>
+
+                <button class="menu-option" onclick="selectMode('multiple')">
+                    FLERVAL
+                    <div class="mode-description">4 alternativ att välja mellan</div>
+                </button>
+
+                <button class="menu-option" onclick="selectMode('text')">
+                    FRITEXT
+                    <div class="mode-description">Skriv fågelns namn själv</div>
+                </button>
+
+                <button class="menu-option" onclick="selectMode('mixed')">
+                    BLANDAD
+                    <div class="mode-description">Både flerval och fritext</div>
+                </button>
+
+                <div class="menu-title" style="margin-top: 30px;">═══ SVÅRIGHETSGRAD ═══</div>
+
+                <div class="difficulty-selector">
+                    <button class="diff-btn active" onclick="selectDifficulty('easy', this)">LÄTT</button>
+                    <button class="diff-btn" onclick="selectDifficulty('medium', this)">NORMAL</button>
+                    <button class="diff-btn" onclick="selectDifficulty('hard', this)">SVÅR</button>
+                    <button class="diff-btn" onclick="selectDifficulty('mixed', this)">BLANDAD</button>
+                </div>
+
+                <div style="text-align: center; margin-top: 20px; font-size: 0.9em; color: #888;">
+                    LÄTT: Mer tid, vanliga fåglar<br>
+                    NORMAL: Standard<br>
+                    SVÅR: Mindre tid, ovanliga arter<br>
+                    BLANDAD: Alla svårighetsgrader
+                </div>
+            </div>
+
+            <div class="menu-box">
+                <div class="menu-title">═══ HIGHSCORE ═══</div>
+                <ul class="highscore-list" id="menu-highscore">
+                    <li><span>Inga poäng ännu</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div class="screen" id="quiz-screen">
+            <div class="question-info">
+                <div class="question-counter" id="question-counter">FRÅGA 1/10</div>
+                <div class="timer" id="timer">⏱ 00:00</div>
+                <div class="score-display" id="score-display">POÄNG: 0</div>
+            </div>
+
+            <div style="text-align: center;">
+                <span class="question-type-badge" id="question-type-badge">FLERVAL</span>
+                <span class="question-type-badge difficulty-badge" id="difficulty-badge">LÄTT</span>
+            </div>
+
+            <div class="bird-image-container">
+                <img class="bird-image" id="bird-image" src="" alt="Fågelbild">
+            </div>
+
+            <div class="options-container" id="options-container">
+                <!-- Options will be inserted here -->
+            </div>
+
+            <div class="text-input-container" id="text-input-container" style="display: none;">
+                <input type="text" class="text-input" id="text-input" placeholder="SKRIV FÅGELNS NAMN..." autocomplete="off">
+                <br>
+                <button class="submit-btn" onclick="submitTextAnswer()">SVARA</button>
+            </div>
+
+            <div class="feedback" id="feedback"></div>
+
+            <div style="text-align: center;">
+                <button class="next-btn" id="next-btn" onclick="nextQuestion()">NÄSTA FRÅGA ►</button>
+            </div>
+        </div>
+
+        <!-- Results Screen -->
+        <div class="screen" id="results-screen">
+            <div class="results-box">
+                <div class="menu-title">═══ QUIZ KLART! ═══</div>
+
+                <div class="final-score" id="final-score">0</div>
+                <div style="color: #ffff00; font-size: 0.6em;">POÄNG</div>
+
+                <div class="stats" id="stats">
+                    RÄTTA SVAR: 0/10<br>
+                    TID: 00:00<br>
+                    SVÅRIGHETSGRAD: NORMAL
+                </div>
+
+                <div class="name-input-container" id="name-input-container">
+                    <div style="color: #00ff00; font-size: 0.6em; margin-bottom: 10px;">
+                        ★ NY HIGHSCORE! ★
+                    </div>
+                    <input type="text" class="text-input" id="name-input" placeholder="DITT NAMN" maxlength="10">
+                    <br>
+                    <button class="submit-btn" onclick="saveHighscore()">SPARA</button>
+                </div>
+
+                <div class="highscore-container">
+                    <div class="highscore-title">═══ HIGHSCORE ═══</div>
+                    <ul class="highscore-list" id="result-highscore"></ul>
+                </div>
+
+                <button class="menu-option" style="margin-top: 20px;" onclick="restartGame()">
+                    SPELA IGEN
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
