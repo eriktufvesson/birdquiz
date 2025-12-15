@@ -339,8 +339,13 @@ function submitTextAnswer() {
 }
 
 // Handle enter key for text input
-document.addEventListener('keypress', function(e) {
+document.addEventListener('keydown', function(e) {
     if (e.key === 'Enter') {
+        const nameInputContainer = document.getElementById('name-input-container');
+        if (nameInputContainer.classList.contains('visible')) {
+            saveHighscore();
+            return;
+        }
         const textContainer = document.getElementById('text-input-container');
         if (textContainer.style.display !== 'none' && !answered) {
             submitTextAnswer();
@@ -388,6 +393,7 @@ function endGame() {
     if (isHighscore && score > 0) {
         document.getElementById('name-input-container').classList.add('visible');
         document.getElementById('name-input').focus();
+        playSound('fanfare');
     } else {
         document.getElementById('name-input-container').classList.remove('visible');
     }
@@ -477,6 +483,46 @@ function playSound(type) {
             oscillator.frequency.setValueAtTime(659.25, audioCtx.currentTime + 0.15);
             oscillator.frequency.setValueAtTime(783.99, audioCtx.currentTime + 0.3);
             oscillator.frequency.setValueAtTime(1046.50, audioCtx.currentTime + 0.45);
+        } else if (type === 'fanfare') {
+            // Triumphant fanfare melody
+            const osc2 = audioCtx.createOscillator();
+            const gain2 = audioCtx.createGain();
+            osc2.connect(gain2);
+            gain2.connect(audioCtx.destination);
+
+            // Main melody - trumpet-like fanfare
+            oscillator.frequency.setValueAtTime(392.00, audioCtx.currentTime);        // G4
+            oscillator.frequency.setValueAtTime(392.00, audioCtx.currentTime + 0.15); // G4
+            oscillator.frequency.setValueAtTime(523.25, audioCtx.currentTime + 0.3);  // C5
+            oscillator.frequency.setValueAtTime(659.25, audioCtx.currentTime + 0.5);  // E5
+            oscillator.frequency.setValueAtTime(783.99, audioCtx.currentTime + 0.7);  // G5
+            oscillator.frequency.setValueAtTime(1046.50, audioCtx.currentTime + 0.9); // C6
+            oscillator.frequency.setValueAtTime(783.99, audioCtx.currentTime + 1.1);  // G5
+            oscillator.frequency.setValueAtTime(1046.50, audioCtx.currentTime + 1.3); // C6 (hold)
+
+            // Harmony
+            osc2.frequency.setValueAtTime(261.63, audioCtx.currentTime);        // C4
+            osc2.frequency.setValueAtTime(261.63, audioCtx.currentTime + 0.15); // C4
+            osc2.frequency.setValueAtTime(329.63, audioCtx.currentTime + 0.3);  // E4
+            osc2.frequency.setValueAtTime(392.00, audioCtx.currentTime + 0.5);  // G4
+            osc2.frequency.setValueAtTime(523.25, audioCtx.currentTime + 0.7);  // C5
+            osc2.frequency.setValueAtTime(659.25, audioCtx.currentTime + 0.9);  // E5
+            osc2.frequency.setValueAtTime(523.25, audioCtx.currentTime + 1.1);  // C5
+            osc2.frequency.setValueAtTime(659.25, audioCtx.currentTime + 1.3);  // E5
+
+            oscillator.type = 'sawtooth';
+            osc2.type = 'triangle';
+
+            gainNode.gain.setValueAtTime(0.15, audioCtx.currentTime);
+            gainNode.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 1.8);
+            gain2.gain.setValueAtTime(0.1, audioCtx.currentTime);
+            gain2.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 1.8);
+
+            oscillator.start(audioCtx.currentTime);
+            oscillator.stop(audioCtx.currentTime + 1.8);
+            osc2.start(audioCtx.currentTime);
+            osc2.stop(audioCtx.currentTime + 1.8);
+            return;
         }
 
         oscillator.type = 'square';

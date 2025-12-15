@@ -431,7 +431,7 @@ h1 {
 .highscore-list li.new-score {
     background: rgba(255, 255, 0, 0.2);
     border-color: #ffff00;
-    animation: pulse 0.5s infinite;
+    animation: pulse 0.5s 5s;
 }
 
 .rank {
