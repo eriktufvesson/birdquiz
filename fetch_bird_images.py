@@ -13,6 +13,16 @@ HEADERS = {
     "User-Agent": "BirdQuiz/1.0 (https://github.com/birdquiz; contact@example.com)"
 }
 
+BLOCKLIST_FILE = "blocked_images.json"
+
+
+def load_blocklist():
+    try:
+        with open(BLOCKLIST_FILE, "r", encoding="utf-8") as f:
+            return set(json.load(f))
+    except (FileNotFoundError, json.JSONDecodeError):
+        return set()
+
 # Nyckelord som indikerar oönskade bilder
 EXCLUDE_PATTERNS = [
     r"egg",
@@ -196,32 +206,36 @@ def fetch_inaturalist_images(scientific_name, max_images=3):
 def fetch_bird_images(bird_name, scientific_name=None, max_images=3):
     """Hämta bilder från flera källor."""
     all_images = []
+    blocklist = load_blocklist()
+
+    def add_if_valid(url):
+        if url and url not in all_images and url not in blocklist:
+            all_images.append(url)
+            return True
+        return False
 
     print(f"  Söker på Wikimedia Commons...")
 
     # Sök med vetenskapligt namn först (mer precist)
     if scientific_name:
-        wikimedia_sci = fetch_wikimedia_images(scientific_name, max_images=max_images + 2)
-        all_images.extend(wikimedia_sci)
-        print(f"    Hittade {len(wikimedia_sci)} med vetenskapligt namn")
+        wikimedia_sci = fetch_wikimedia_images(scientific_name, max_images=max_images + 5)
+        added = sum(1 for url in wikimedia_sci if add_if_valid(url))
+        print(f"    Hittade {added} med vetenskapligt namn")
 
     # Komplettera med svenskt namn om det behövs
     if len(all_images) < max_images:
-        wikimedia_sv = fetch_wikimedia_images(bird_name, max_images=max_images + 2)
+        wikimedia_sv = fetch_wikimedia_images(bird_name, max_images=max_images + 5)
         for url in wikimedia_sv:
-            if url not in all_images:
-                all_images.append(url)
+            add_if_valid(url)
         print(f"    Totalt {len(all_images)} från Wikimedia")
 
     # Sök på iNaturalist om vi behöver fler
     if len(all_images) < max_images and scientific_name:
         print(f"  Söker på iNaturalist...")
         time.sleep(0.5)  # Rate limiting
-        inat_images = fetch_inaturalist_images(scientific_name, max_images=max_images)
-        for url in inat_images:
-            if url not in all_images:
-                all_images.append(url)
-        print(f"    Hittade {len(inat_images)} från iNaturalist")
+        inat_images = fetch_inaturalist_images(scientific_name, max_images=max_images + 3)
+        added = sum(1 for url in inat_images if add_if_valid(url))
+        print(f"    Hittade {added} från iNaturalist")
 
     return all_images[:max_images]
 

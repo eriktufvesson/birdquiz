@@ -9,6 +9,7 @@ app = Flask(__name__)
 CORS(app)
 
 BIRDS_FILE = "birds.json"
+BLOCKLIST_FILE = "blocked_images.json"
 
 HEADERS = {
     "User-Agent": "BirdQuiz/1.0 (https://github.com/birdquiz; contact@example.com)"
@@ -35,6 +36,25 @@ def load_birds():
 def save_birds(birds):
     with open(BIRDS_FILE, "w", encoding="utf-8") as f:
         json.dump(birds, f, ensure_ascii=False, indent=4)
+
+
+def load_blocklist():
+    try:
+        with open(BLOCKLIST_FILE, "r", encoding="utf-8") as f:
+            return set(json.load(f))
+    except (FileNotFoundError, json.JSONDecodeError):
+        return set()
+
+
+def save_blocklist(blocklist):
+    with open(BLOCKLIST_FILE, "w", encoding="utf-8") as f:
+        json.dump(list(blocklist), f, ensure_ascii=False, indent=4)
+
+
+def add_to_blocklist(url):
+    blocklist = load_blocklist()
+    blocklist.add(url)
+    save_blocklist(blocklist)
 
 
 # Hämta alla fåglar
@@ -104,6 +124,8 @@ def delete_image(index, image_index):
         if "images" in bird and 0 <= image_index < len(bird["images"]):
             deleted_image = bird["images"].pop(image_index)
             save_birds(birds)
+            # Lägg till i blocklistan så den inte hämtas igen
+            add_to_blocklist(deleted_image)
             return jsonify({"success": True, "deleted": deleted_image})
     return jsonify({"error": "Bild hittades inte"}), 404
 
@@ -257,26 +279,30 @@ def fetch_inaturalist_images(scientific_name, max_images=3):
 def fetch_bird_images(bird_name, scientific_name=None, max_images=3):
     """Hämta bilder från flera källor."""
     all_images = []
+    blocklist = load_blocklist()
+
+    def add_if_valid(url):
+        if url and url not in all_images and url not in blocklist:
+            all_images.append(url)
 
     # Sök med vetenskapligt namn först
     if scientific_name:
-        wikimedia_sci = fetch_wikimedia_images(scientific_name, max_images=max_images + 2)
-        all_images.extend(wikimedia_sci)
+        wikimedia_sci = fetch_wikimedia_images(scientific_name, max_images=max_images + 5)
+        for url in wikimedia_sci:
+            add_if_valid(url)
 
     # Komplettera med svenskt namn
     if len(all_images) < max_images:
-        wikimedia_sv = fetch_wikimedia_images(bird_name, max_images=max_images + 2)
+        wikimedia_sv = fetch_wikimedia_images(bird_name, max_images=max_images + 5)
         for url in wikimedia_sv:
-            if url not in all_images:
-                all_images.append(url)
+            add_if_valid(url)
 
     # Sök på iNaturalist om vi behöver fler
     if len(all_images) < max_images and scientific_name:
         time.sleep(0.5)
-        inat_images = fetch_inaturalist_images(scientific_name, max_images=max_images)
+        inat_images = fetch_inaturalist_images(scientific_name, max_images=max_images + 3)
         for url in inat_images:
-            if url not in all_images:
-                all_images.append(url)
+            add_if_valid(url)
 
     return all_images[:max_images]
 

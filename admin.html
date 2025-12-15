@@ -347,6 +347,110 @@
             font-weight: bold;
             color: #667eea;
         }
+
+        /* Image Modal / Lightbox */
+        .image-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 2000;
+            cursor: pointer;
+        }
+
+        .image-modal.active {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .image-modal-content {
+            position: relative;
+            max-width: 90vw;
+            max-height: 90vh;
+        }
+
+        .image-modal-content img {
+            max-width: 90vw;
+            max-height: 85vh;
+            object-fit: contain;
+            border-radius: 5px;
+        }
+
+        .image-modal-close {
+            position: absolute;
+            top: -40px;
+            right: 0;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 36px;
+            cursor: pointer;
+            padding: 5px 15px;
+        }
+
+        .image-modal-close:hover {
+            color: #f56565;
+        }
+
+        .image-modal-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.2);
+            border: none;
+            color: white;
+            font-size: 48px;
+            cursor: pointer;
+            padding: 20px 15px;
+            transition: background 0.3s;
+        }
+
+        .image-modal-nav:hover {
+            background: rgba(255, 255, 255, 0.4);
+        }
+
+        .image-modal-prev {
+            left: 20px;
+        }
+
+        .image-modal-next {
+            right: 20px;
+        }
+
+        .image-modal-info {
+            position: absolute;
+            bottom: -35px;
+            left: 0;
+            right: 0;
+            text-align: center;
+            color: white;
+            font-size: 14px;
+        }
+
+        .image-modal-delete {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: #f56565;
+            border: none;
+            color: white;
+            font-size: 14px;
+            cursor: pointer;
+            padding: 8px 15px;
+            border-radius: 5px;
+        }
+
+        .image-modal-delete:hover {
+            background: #e53e3e;
+        }
+
+        .image-wrapper img {
+            cursor: pointer;
+        }
     </style>
 </head>
 <body>
@@ -439,10 +543,26 @@
         </div>
     </div>
 
+    <!-- Image Modal / Lightbox -->
+    <div class="image-modal" id="imageModal" onclick="closeImageModal(event)">
+        <button class="image-modal-nav image-modal-prev" onclick="navigateImage(-1, event)">❮</button>
+        <div class="image-modal-content" onclick="event.stopPropagation()">
+            <button class="image-modal-delete" onclick="deleteCurrentImage()">🗑️ Ta bort</button>
+            <button class="image-modal-close" onclick="closeImageModal()">&times;</button>
+            <img id="imageModalImg" src="" alt="">
+            <div class="image-modal-info" id="imageModalInfo"></div>
+        </div>
+        <button class="image-modal-nav image-modal-next" onclick="navigateImage(1, event)">❯</button>
+    </div>
+
     <script>
         const API_URL = 'http://localhost:5001/api';
         let birds = [];
         let currentEditIndex = null;
+
+        // Image modal state
+        let currentImageBirdIndex = null;
+        let currentImageIndex = null;
 
         // Ladda alla fåglar
         async function loadBirds() {
@@ -501,8 +621,8 @@
                 const imagesHtml = bird.images && bird.images.length > 0
                     ? bird.images.map((img, imgIndex) => `
                         <div class="image-wrapper">
-                            <img src="${img}" alt="${bird.name}" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E❓%3C/text%3E%3C/svg%3E'">
-                            <button class="image-delete" onclick="deleteImage(${actualIndex}, ${imgIndex})" title="Ta bort bild">×</button>
+                            <img src="${img}" alt="${bird.name}" onclick="openImageModal(${actualIndex}, ${imgIndex})" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E❓%3C/text%3E%3C/svg%3E'">
+                            <button class="image-delete" onclick="event.stopPropagation(); deleteImage(${actualIndex}, ${imgIndex})" title="Ta bort bild">×</button>
                         </div>
                     `).join('')
                     : '<div class="no-images">Inga bilder</div>';
@@ -744,6 +864,87 @@
                 console.error('Kunde inte hämta bilder:', error);
             }
         }
+
+        // Image modal functions
+        function openImageModal(birdIndex, imageIndex) {
+            currentImageBirdIndex = birdIndex;
+            currentImageIndex = imageIndex;
+            updateImageModal();
+            document.getElementById('imageModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeImageModal(event) {
+            if (event && event.target !== event.currentTarget) return;
+            document.getElementById('imageModal').classList.remove('active');
+            document.body.style.overflow = '';
+            currentImageBirdIndex = null;
+            currentImageIndex = null;
+        }
+
+        function updateImageModal() {
+            const bird = birds[currentImageBirdIndex];
+            const img = document.getElementById('imageModalImg');
+            const info = document.getElementById('imageModalInfo');
+
+            img.src = bird.images[currentImageIndex];
+            info.textContent = `${bird.name} - Bild ${currentImageIndex + 1} av ${bird.images.length}`;
+        }
+
+        function navigateImage(direction, event) {
+            if (event) event.stopPropagation();
+            const bird = birds[currentImageBirdIndex];
+            const totalImages = bird.images.length;
+
+            currentImageIndex = (currentImageIndex + direction + totalImages) % totalImages;
+            updateImageModal();
+        }
+
+        async function deleteCurrentImage() {
+            if (!confirm('Ta bort denna bild?')) return;
+
+            try {
+                const response = await fetch(`${API_URL}/birds/${currentImageBirdIndex}/images/${currentImageIndex}`, {
+                    method: 'DELETE'
+                });
+
+                if (response.ok) {
+                    await loadBirds();
+
+                    // Check if there are more images
+                    const bird = birds[currentImageBirdIndex];
+                    if (!bird.images || bird.images.length === 0) {
+                        closeImageModal();
+                    } else {
+                        // Adjust index if needed
+                        if (currentImageIndex >= bird.images.length) {
+                            currentImageIndex = bird.images.length - 1;
+                        }
+                        updateImageModal();
+                    }
+                } else {
+                    alert('Fel vid borttagning av bild');
+                }
+            } catch (error) {
+                console.error('Fel:', error);
+                alert('Kunde inte ta bort bild');
+            }
+        }
+
+        // Keyboard navigation for image modal
+        document.addEventListener('keydown', (e) => {
+            if (!document.getElementById('imageModal').classList.contains('active')) return;
+
+            if (e.key === 'Escape') {
+                closeImageModal();
+            } else if (e.key === 'ArrowLeft') {
+                navigateImage(-1);
+            } else if (e.key === 'ArrowRight') {
+                navigateImage(1);
+            } else if (e.key === 'Delete' || e.key === 'Backspace') {
+                deleteCurrentImage();
+            }
+        });
 
         // Ladda fåglar när sidan laddas
         loadBirds();
