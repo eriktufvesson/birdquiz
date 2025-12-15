@@ -13,7 +13,8 @@
             "https://upload.wikimedia.org/wikipedia/commons/3/3c/Great_Tit_%28Parus_major%29_1.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/6/6f/Great_Tit_fledgeling.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/b/bc/Hammer_hold_Great_tit.jpg"
-        ]
+        ],
+        "scientificName": "Parus major"
     },
     {
         "name": "Blåmes",
@@ -25,27 +26,26 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/8/86/Eurasian_blue_tit_Lancashire.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/99/Aphididae_%28aka%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/8d/BlueTitFigurine.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/a/ae/BlueTitThreatening.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/c/c4/Blue_Tit_%2835254734620%29.jpg"
-        ]
+        ],
+        "scientificName": "Cyanistes caeruleus"
     },
     {
         "name": "Koltrast",
         "difficulty": "easy",
         "confusionSpecies": [
             "Stare",
-            "Kaja",
+            "Björktrast",
             "Ringtrast"
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/a/ad/%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9_%D0%B4%D1%80%D0%BE%D0%B7%D0%B4_%28Turdus_merula%2C_per_aspera%29%2C_%D0%91%D0%B8%D1%82%D1%86%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D1%81.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b0/Amselkueken.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/f/f1/Birds_of_Sweden_2016_31.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/1/1e/Blackbird_1.JPG",
             "https://upload.wikimedia.org/wikipedia/commons/3/38/Blackbird_female.jpg"
-        ]
+        ],
+        "scientificName": "Turdus merula"
     },
     {
         "name": "Gråsparv",
@@ -58,10 +58,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/d/d9/House_sparrowII.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/e/ef/Family_That_Bathes_Together.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/3/34/Faroe_stamp_344_house_sparrow_%28passer_domesticus%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/27/F%C3%A5gel---2020.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/50/Gorri%C3%B3n.passer.domesticus.chick.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/1/10/2016.10.04.-04-Mannheim_Vogelstang--Haussperling-Maennchen.jpg"
+        ],
+        "scientificName": "Passer domesticus"
     },
     {
         "name": "Pilfink",
@@ -73,11 +72,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/f/ff/Thirsty_sparrow.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/78/Crioceris_asparagi.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/6/6d/Linnaeuspage183.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/a/aa/Nest_of_Passer_montanus_A.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/7d/Noia_64_mimetypes_pdf.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/a/a9/Eurasian-Tree-Sparrow.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/c/cf/Eurasian_Tree_Sparrow_%283352252620%29.jpg"
+        ],
+        "scientificName": "Passer montanus"
     },
     {
         "name": "Sparvhök",
@@ -90,10 +88,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/5/58/Spurvehoeg.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/b/b4/AccipiterNisusFlightC_new.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/d/d2/Accipiter_nisus_-in_flight-8-4c.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/f/f0/Accipiter_nisus_Forst_Jungfernheide_080610.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/3/39/Accipiter_nisus_MHNT.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/d/d2/Accipiter_nisus_-in_flight-8-4c.jpg"
+        ],
+        "scientificName": "Accipiter nisus"
     },
     {
         "name": "Hussvala",
@@ -106,10 +103,10 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/2/2e/Mehlschwalbe_Delichon_urbicum.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/5/51/Bysvale.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/c/c5/Delichon_urbicum.png",
             "https://upload.wikimedia.org/wikipedia/commons/2/26/Delichon_urbicum_%28Adrian_Benko%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/a/a5/Delichon_urbicum_-Iceland_-flying-8.jpg"
-        ]
+        ],
+        "scientificName": "Delichon urbicum"
     },
     {
         "name": "Skata",
@@ -122,10 +119,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/4/4b/%D0%A1%D0%BE%D1%80%D0%BE%D0%BA%D0%B0_%28Pica_pica%29%2C_%D0%9A%D0%B0%D0%BB%D0%B8%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/c/c2/Birds_of_Sweden_2016_35.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/29/Cui_Bai_-_Magpies_and_Hare.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b9/Dead_magpie.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/83/Don_Manuel_Osorio_Manrique_de_Z%C3%BA%C3%B1iga.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/b/b6/Common_magpie_%28Pica_pica%29.jpg"
+        ],
+        "scientificName": "Pica pica"
     },
     {
         "name": "Kaja",
@@ -138,10 +134,10 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/a/a1/%D0%93%D0%B0%D0%BB%D0%BA%D0%B0_%28Corvus_monedula%29%2C_%D0%A6%D0%B0%D1%80%D0%B8%D1%86%D1%8B%D0%BD%D0%BE.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/7/72/Birds_of_Sweden_2016_54.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/0/03/Coloeus_monedula_MHNT.ZOO.2010.11.172.3.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/1/1f/Corvus_monedula_-Kadriog%2C_Tallinn%2C_Harju_County%2C_Estonia-8.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/d/d1/Corvus_monedula_007.jpg"
-        ]
+        ],
+        "scientificName": "Coloeus monedula"
     },
     {
         "name": "Fiskmås",
@@ -157,7 +153,8 @@
             "https://upload.wikimedia.org/wikipedia/commons/1/1f/Common_Gull_Larus_canus%2C_Vaxholm_Sweden_1.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/f/f6/Common_gull_catches_a_salmon_fry.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/d/d7/Fiskm%C3%A5s_%28Larus_canus%29_-_Ystad-2023.jpg"
-        ]
+        ],
+        "scientificName": "Larus canus"
     },
     {
         "name": "Ängspiplärka",
@@ -170,10 +167,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/0/06/Wiesenpieper_Anthus_pratensis.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/1/12/6830_Norre_Nebel%2C_Denmark_-_panoramio_%281%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/9a/Almost_Scrambled_-_geograph.org.uk_-_423837.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/3/3e/AnthusPratensisIUCNver2019_1.png",
             "https://upload.wikimedia.org/wikipedia/commons/7/74/Anthus_pratensis-3.jpg"
-        ]
+        ],
+        "scientificName": "Anthus pratensis"
     },
     {
         "name": "Bofink",
@@ -187,9 +183,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/b/bd/Chaffinch_-_Italy_S4E3792_%2823051118261%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/8/86/20240616_Buchfink_%28%28Fringilla_coelebs%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/0/02/Female_Chaffinch_800.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b9/Fringilla_coelebs_male2.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/26/Rangemap-pinson.PNG"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/b/b9/Fringilla_coelebs_male2.jpg"
+        ],
+        "scientificName": "Fringilla coelebs"
     },
     {
         "name": "Sädesärla",
@@ -201,26 +197,53 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/d/d3/Bergeronnette_grise.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/0/0d/Cuculus_canorus_canorus_MHNT.ZOO.2010.11.150.39.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/3/38/Hakusekirei_06f5184cav.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/1/14/IMG_2687_filtered.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/82/Linerleegg.JPG"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/1/14/IMG_2687_filtered.jpg"
+        ],
+        "scientificName": "Motacilla alba"
     },
     {
         "name": "Grågås",
         "difficulty": "easy",
         "confusionSpecies": [
             "Kanadagås",
-            "Sångsvan",
+            "Skogsgås",
             "Knölsvan"
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/d/d3/Greylag_goose_Kjaergaard_2.JPG",
             "https://upload.wikimedia.org/wikipedia/commons/a/a8/Anser_anser_EM1B9595_%2833952161753%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/d/db/Anser_anser_MHNT.ZOO.2010.11.14.3.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/a/ad/Anser_anser_colony.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/e4/Anser_anser_distribution_map.png"
+            "https://upload.wikimedia.org/wikipedia/commons/a/ad/Anser_anser_colony.jpg"
+        ],
+        "scientificName": "Anser anser"
+    },
+    {
+        "name": "Skogsgås",
+        "scientificName": "Anser fabalis",
+        "difficulty": "hard",
+        "confusionSpecies": [
+            "Grågås",
+            "Tundragås",
+            "Vitkindad gås"
+        ],
+        "images": [
+            "https://upload.wikimedia.org/wikipedia/commons/6/64/Anser_fabalis_fabalis%2C_Kangasala%2C_Suomi_-_Finland_1.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/0/07/Anser_fabalis_fabalis%2C_Kurortny_District%2C_St_Petersburg%2C_Russia_1.jpg"
+        ]
+    },
+    {
+        "name": "Tundragås",
+        "scientificName": "Anser serrirostris",
+        "difficulty": "hard",
+        "confusionSpecies": [
+            "Grågås",
+            "Skogsgås",
+            "Spetsbergsgås"
+        ],
+        "images": [
+            "https://upload.wikimedia.org/wikipedia/commons/5/50/101777_%E8%B1%86%E9%9B%81%E4%BE%86%E8%87%A8.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/3/3d/Anser_fabalis_Arnoud_B_van_den_Berg.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/4/46/Anser_serrirostris%2C_Billdal%2C_Vastra_Gotaland%2C_Sweden_1.jpg"
         ]
     },
     {
@@ -233,11 +256,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/9/96/Common_Redstart_-_Segrate_-_Italy_S4E2518-1_%2819357313382%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/54/Distribution_ph_phoenicurus.png",
             "https://upload.wikimedia.org/wikipedia/commons/9/9b/Gekraagde_Roodstaart_20040627.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/2/27/Phoenicurus_phoenicurus_eggs.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/a/ae/Phoenicurus_phoenicurus_female.jpg"
-        ]
+        ],
+        "scientificName": "Phoenicurus phoenicurus"
     },
     {
         "name": "Nötväcka",
@@ -251,9 +273,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/d/da/Kleiber_pae.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/4/45/2017.07.05.-14-NaturCampingplatz_am_Springsee-Storkow_%28Mark%29--Kleiber-Maennchen.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/9/99/Mungyeong_Sitta_europaea.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/1/1b/Sitta_europaea_EM1B1700_%2827808958998%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/5e/Sitta_europaea_MHNT.ZOO.2010.11.183.1.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/1/1b/Sitta_europaea_EM1B1700_%2827808958998%29.jpg"
+        ],
+        "scientificName": "Sitta europaea"
     },
     {
         "name": "Gärdsmyg",
@@ -265,11 +287,11 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/8/83/Zaunkoenig-photo.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/7a/Cuculus_canorus_canorus_MHNT.ZOO.2010.11.149.17.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/6/6c/Ein_neugieriger_Zaunk%C3%B6nig.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/d/d5/G%C3%A4rdsmyg_%28Troglodytes_troglodytes%29_-_Ystad-2019.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/6/66/Troglodytes_troglodytes_fumigatus.JPG"
-        ]
+        ],
+        "scientificName": "Troglodytes troglodytes"
     },
     {
         "name": "Grönfink",
@@ -281,11 +303,9 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/6/6e/European_Greenfinch_-_Italy_S4E5435_%2823013963086%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/4/4b/Carduelis_chloris_distribution_map.png",
-            "https://upload.wikimedia.org/wikipedia/commons/5/56/Carduelischloriseggs.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/4/48/Chloris_chloris_female.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b4/Cuculus_canorus_bangsi_MHNT.ZOO.2010.11.150.42.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/4/48/Chloris_chloris_female.jpg"
+        ],
+        "scientificName": "Chloris chloris"
     },
     {
         "name": "Stjärtmes",
@@ -298,10 +318,10 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/d/d1/Aegithalos_caudatus_-Mongolia_-perching-8.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/6/60/Aegithalos_caudatus_1_%28Bohu%C5%A1_%C4%8C%C3%AD%C4%8Del%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/71/Aegithalos_caudatus_MHNT.ZOO.2010.11.180.1.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/6/6c/Long-tailed_Tit_Aegithalos_caudatus.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/3/33/Long-tailed_tit%2C_Aegithalos_caudatus_IMG_9933.JPG"
-        ]
+        ],
+        "scientificName": "Aegithalos caudatus"
     },
     {
         "name": "Sånglärka",
@@ -313,11 +333,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/8/87/Feldlerche.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/bd/AlaudaArvensisIUCNver2019_1.png",
-            "https://upload.wikimedia.org/wikipedia/commons/2/20/Alauda_arvensis_nest_2_beentree.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/a/aa/Eurasian_Skylark_%28Alauda_arvensis%29_%2831273758617%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/e/e1/Feldlerche_Fr%C3%BChling_NSG.jpg"
-        ]
+        ],
+        "scientificName": "Alauda arvensis"
     },
     {
         "name": "Kungsfiskare",
@@ -329,11 +348,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/f/f1/Kingfisher-bird-863495.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/59/Alcedo_atthis_-range_map-2-cp.png",
             "https://upload.wikimedia.org/wikipedia/commons/2/29/Alcedo_atthis_2_%28Marek_Szczepanek%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/d/df/Alcedo_atthis_3494.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/6/6f/Alcedo_atthis_MHNT_ZOO_2010_11_160_Arcy-sur-Cure.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/d/df/Alcedo_atthis_3494.jpg"
+        ],
+        "scientificName": "Alcedo atthis"
     },
     {
         "name": "Större hackspett",
@@ -346,10 +364,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/2/27/%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9_%D0%BF%D1%91%D1%81%D1%82%D1%80%D1%8B%D0%B9_%D0%B4%D1%8F%D1%82%D0%B5%D0%BB_%D1%81_%D0%A3%D1%81%D1%8B%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%BF%D0%BE%D0%BB%D1%8F%D0%BD%D1%8B.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/f/f1/Dendrocopos_major_EM1B2740_%2835219260101%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/0/05/Dendrocopos_major_MHNT_232.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/4/41/Dendrocopos_major_distribution_map.png",
             "https://upload.wikimedia.org/wikipedia/commons/c/ce/Dendrocopos_major_juvenile_V%C3%A4rmd%C3%B6_Sweden_July_2022.jpg"
-        ]
+        ],
+        "scientificName": "Dendrocopos major"
     },
     {
         "name": "Tornseglare",
@@ -361,11 +378,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/b/be/Apus_apus_-Barcelona%2C_Spain-8_%281%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/91/ApusApusDistribution.png",
             "https://upload.wikimedia.org/wikipedia/commons/d/dc/ApusApusKlausRoggel01.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b7/ApusApusKlausRoggel02.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/8/8a/ApusApusKlausRoggel03.jpg"
-        ]
+        ],
+        "scientificName": "Apus apus"
     },
     {
         "name": "Biätare",
@@ -378,10 +394,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/c/c0/Abejaruco_sobre_higuera.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/9/93/Bi-fr_IMG_6460-2.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/3/3f/Merops_apiaster_04.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/8b/Merops_apiaster_MHNT_ZOO_2010_11_160_Saintes-Maries-de-la-Mer.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/a/a3/Merops_apiaster_en.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/3/3f/Merops_apiaster_04.jpg"
+        ],
+        "scientificName": "Merops apiaster"
     },
     {
         "name": "Havsörn",
@@ -394,10 +409,10 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/6/6d/Bielik1.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/3/3f/Bielik_kania.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/5f/Haliaeetus_albicilla_distribution_map.png",
             "https://upload.wikimedia.org/wikipedia/commons/7/75/Haliaetus_albicilla_EM1B6105_%2836113012745%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/a/ae/Haliaetus_albicilla_EM1B6222_%2832566003743%29.jpg"
-        ]
+        ],
+        "scientificName": "Haliaeetus albicilla"
     },
     {
         "name": "Rödhake",
@@ -409,11 +424,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/a/af/%D0%97%D0%B0%D1%80%D1%8F%D0%BD%D0%BA%D0%B0_-_%D0%BC%D0%B0%D0%BB%D0%B8%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0_%28Erithacus_rubecula%29%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/7b/Cuculus_canorus_canorus_MHNT.ZOO.2010.11.150.1.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/d/d1/Erithacus-rubecula-melophilus_Dublin-Ireland.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/c/ca/Erithacus_rubecula-eggs.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/4/43/Erithacus_rubecula_ringed_by_Landsort_Bird_Observatory-1.JPG"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/a/a3/030_European_robin_in_the_Camargue_Photo_by_Giles_Laurent.jpg"
+        ],
+        "scientificName": "Erithacus rubecula"
     },
     {
         "name": "Domherre",
@@ -426,10 +440,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/5/57/Bullfinch_at_Pennington_Flash.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/b/b1/Br%C3%BCtender_Gimpel.png",
-            "https://upload.wikimedia.org/wikipedia/commons/6/68/PyrrhulaPyrrhulaIUCN2019-3.png",
-            "https://upload.wikimedia.org/wikipedia/commons/d/d4/Pyrrhula_pyrrhula_europoea_Gouvieux_222.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/a/a7/Pyrrhula_pyrrhula_female_2.jpg"
-        ]
+        ],
+        "scientificName": "Pyrrhula pyrrhula"
     },
     {
         "name": "Grönsiska",
@@ -443,9 +456,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/9/9e/Carduelis_spinus_male.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/f/f0/Carduelis_spinus_-_female.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/1/16/Carduelis_spinus_-_male.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/4/4c/Carduelis_spinus_1_%28Martin_Mecnarowski%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b9/Carduelis_spinus_MHNT.ZOO.2010.11_Anvers.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/4/4c/Carduelis_spinus_1_%28Martin_Mecnarowski%29.jpg"
+        ],
+        "scientificName": "Spinus spinus"
     },
     {
         "name": "Steglits",
@@ -458,10 +471,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/a/ab/Carduelis_carduelis_1_%28Marek_Szczepanek%29_%28cropped%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/b/b1/Carduelis_carduelis_2_%28Marek_Szczepanek%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/88/Carduelis_carduelis_carduelis_MHNT_223_Lamb%C3%A9zellec.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/73/Carduelis_carduelis_map.png",
             "https://upload.wikimedia.org/wikipedia/commons/6/64/Fabritius-vink.jpg"
-        ]
+        ],
+        "scientificName": "Carduelis carduelis"
     },
     {
         "name": "Stare",
@@ -477,7 +489,8 @@
             "https://upload.wikimedia.org/wikipedia/commons/9/92/Sort_sol_pdfnet.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/8/88/Star-Jungvogel.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/3/32/Star_Sturnus_vulgaris.jpg"
-        ]
+        ],
+        "scientificName": "Sturnus vulgaris"
     },
     {
         "name": "Kråka",
@@ -490,10 +503,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/d/d7/Corvus_cornix_-perching-8.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/6/63/Corvus_cornix_-Egypt-8.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/4/48/Corvus_corone_20070813.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/4/43/Corvus_corone_map.png",
-            "https://upload.wikimedia.org/wikipedia/commons/8/8f/Crow_Nest_Moscow.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/4/48/Corvus_corone_20070813.jpg"
+        ],
+        "scientificName": "Corvus corone"
     },
     {
         "name": "Korp",
@@ -505,11 +517,11 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/8/89/Corvus_corax_%28Common_Raven%29%2C_Yosemite_NP%2C_CA%2C_US_-_Diliff_%28cropped%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/2b/Bill_Reid_raven.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/e/ea/Common_raves_landfill.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/4/47/Corvus_corax_2405_%288964295344%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/0/06/Corvus_corax_ca.jpg"
-        ]
+        ],
+        "scientificName": "Corvus corax"
     },
     {
         "name": "Råka",
@@ -522,10 +534,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/8/8f/Corvus_Frugilegus_Berlin-2.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/5/5d/2009-10-30_%286%29_Rook%2C_Saatkr%C3%A4he%2C_Corvus_frugilegus.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/a/a0/Bird_silhouettes_2008-07-14_13-00.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/21/Corvus_frugilegus_02.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b6/Corvus_frugilegus_MHNT.ZOO.2010.11.174.1.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/2/21/Corvus_frugilegus_02.JPG"
+        ],
+        "scientificName": "Corvus frugilegus"
     },
     {
         "name": "Nötskrika",
@@ -538,10 +549,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/c/c4/Garrulus_glandarius_D81_7921_%2840741745804%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/a/ac/Eurasian_Jay.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/f/f8/Garrulus_glandarius_distribution.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/e8/Garrulus_glandarius_rufitergum_MHNT_232_Weymouth.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/0/01/N%C3%B8tteskrike.JPG"
-        ]
+        ],
+        "scientificName": "Garrulus glandarius"
     },
     {
         "name": "Gråtrut",
@@ -557,7 +567,8 @@
             "https://upload.wikimedia.org/wikipedia/commons/4/4f/European_herring_gull_%28Larus_argentatus%29_juvenile.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/b/bb/European_herring_gull_%28Larus_argentatus%29_second_winter.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/3/3a/Flygf%C3%A4rdig_gr%C3%A5trut_03_augusti_2024.jpg"
-        ]
+        ],
+        "scientificName": "Larus argentatus"
     },
     {
         "name": "Silltrut",
@@ -573,7 +584,8 @@
             "https://upload.wikimedia.org/wikipedia/commons/1/12/Larus_fuscus_%28Marek_Szczepanek%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/f/f2/Larus_fuscus_%28%C3%96stersj%C3%B6silltrut%29_in_Stockholm_2021.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/7/73/Larus_fuscus_graellsii1.jpg"
-        ]
+        ],
+        "scientificName": "Larus fuscus"
     },
     {
         "name": "Havstrut",
@@ -589,7 +601,8 @@
             "https://upload.wikimedia.org/wikipedia/commons/0/0f/Bruno_Liljefors_-_Havstrutar_1917.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/1/12/Great_black-backed_gull%2C_%28Larus_marinus%29_RWD1.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/6/69/Great_black-backed_gull%2C_%28Larus_marinus%29_RWD2.jpg"
-        ]
+        ],
+        "scientificName": "Larus marinus"
     },
     {
         "name": "Skrattmås",
@@ -605,39 +618,39 @@
             "https://upload.wikimedia.org/wikipedia/commons/4/4b/Black-headed_Gull_from_the_Crossley_ID_Guide_Britain_and_Ireland.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/b/bb/Black-headed_Gulls%2C_London.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/d/d8/Black-headed_gull_%28Chroicocephalus_ridibundus%29_in_flight.jpg"
-        ]
+        ],
+        "scientificName": "Chroicocephalus ridibundus"
     },
     {
-        "name": "Silvertärna",
-        "difficulty": "medium",
         "confusionSpecies": [
             "Fisktärna",
-            "Klippnötväcka",
-            "Vit stork"
+            "Vitvingad tärna",
+            "Kärrtärna"
         ],
+        "difficulty": "medium",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/7/76/Lapintiira_hiekalla.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/a/a9/Arctic_tern_%28Sterna_paradisaea%29_chick.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/56/Arctic_tern_nest_by_Bruce_McAdam.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/8/84/Havterne.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/7/77/Kuestenseeschwalbe-Kniepsand.jpg"
-        ]
+        ],
+        "name": "Silvertärna",
+        "scientificName": "Sterna paradisaea"
     },
     {
-        "name": "Fisktärna",
-        "difficulty": "medium",
         "confusionSpecies": [
             "Silvertärna",
-            "Minervauggla",
-            "Tamduva"
+            "Skräntärna",
+            "Småtärna"
         ],
+        "difficulty": "medium",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/9/90/Charr%C3%A1n_Com%C3%BAn_%28Sterna_hirundo_hirundo%29_%287032870869%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/d/d6/CommonTernmap.png",
             "https://upload.wikimedia.org/wikipedia/commons/b/bf/Common_tern_with_fish.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/0/00/Flussseeschwalbe_6.JPG",
             "https://upload.wikimedia.org/wikipedia/commons/6/6c/Sterna_hirundo_-Bojuru%2C_Rio_Grande_do_Sul%2C_Brasil-8.jpg"
-        ]
+        ],
+        "name": "Fisktärna",
+        "scientificName": "Sterna hirundo"
     },
     {
         "name": "Gräsand",
@@ -649,11 +662,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/b/bf/Anas_platyrhynchos_male_female_quadrat.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/75/A_flock_of_Mallard_ducks_with_hybrids.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/1/1b/Anas_platyrhynchos_distribution_map.png",
             "https://upload.wikimedia.org/wikipedia/commons/9/9b/Birds_of_Sweden_2016_52.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/7/71/Ducklings_with_mum.jpg"
-        ]
+        ],
+        "scientificName": "Anas platyrhynchos"
     },
     {
         "name": "Kricka",
@@ -666,10 +678,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/c/ca/Teal_%28Anas_crecca%29_%287%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/0/07/Anas_carolinensis_FWS.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b9/Anas_crecca_MHNT.ZOO.2010.11.18.3.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/e2/Anas_crecca_distribution_map.png",
             "https://upload.wikimedia.org/wikipedia/commons/f/f0/Common_Teal_%28Anas_crecca%29_near_Hodal%2C_Haryana_W_IMG_6512.jpg"
-        ]
+        ],
+        "scientificName": "Anas crecca"
     },
     {
         "name": "Knipa",
@@ -683,9 +694,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/9/94/Bucephala_clangula.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/9/9e/Bucephala_clangula_EM1B9540_%2833952163073%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/e/e2/Bucephala_clangula_EM1B9776_%2834375186330%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/d/d2/Bucephala_clangula_MHNT.ZOO.2010.11.19.6.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/1/18/Bucephala_clangula_Oulu_20110508.JPG"
-        ]
+        ],
+        "scientificName": "Bucephala clangula"
     },
     {
         "name": "Vigg",
@@ -697,11 +708,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/4/41/Aythya-fuligula_Tufted-Duck.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/7d/AythyaFuligulaIUCNver2018_2.png",
             "https://upload.wikimedia.org/wikipedia/commons/0/04/Aythya_fuligula_Hires.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/6/60/Aythya_fuligula_MHNT.ZOO.2010.11.20.3.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/6/67/Aythya_fuligula_male_eating.JPG"
-        ]
+        ],
+        "scientificName": "Aythya fuligula"
     },
     {
         "name": "Storskrake",
@@ -714,10 +724,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/b/be/Mergus_merganser%2C_female_and_male%2C_Vaxholm%2C_Sweden.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/7/7a/Mergus-merganser-americanus-001.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/3/3a/Mergus_merganser_MHNT.ZOO.2010.11.30.2.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/9d/Mergus_merganser_distr.png",
             "https://upload.wikimedia.org/wikipedia/commons/3/35/Mergus_merganser_fem.jpg"
-        ]
+        ],
+        "scientificName": "Mergus merganser"
     },
     {
         "name": "Småskrake",
@@ -729,11 +738,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/6/65/Mergus_serrator_-New_Jersey_-USA_-winter-8.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/1/1d/Mergus_serrator_MHNT.ZOO.2010.11.30.1.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/9/95/Mergus_serrator_adult_fem.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/95/Mergus_serrator_adult_fem.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/f/f7/Mergus_serrator_distr.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/9/95/Mergus_serrator_adult_fem.jpg"
+        ],
+        "scientificName": "Mergus serrator"
     },
     {
         "name": "Knölsvan",
@@ -749,7 +757,8 @@
             "https://upload.wikimedia.org/wikipedia/commons/1/10/Brosen_swan_young.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/9/9d/CygnusOlorNaturalHabitatMorning.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/3/30/Cygnus_olor_1_%28Marek_Szczepanek%29.jpg"
-        ]
+        ],
+        "scientificName": "Cygnus olor"
     },
     {
         "name": "Sångsvan",
@@ -762,10 +771,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/8/89/Flaxande_s%C3%A5ngsvan_i_Kristianstads_vattenrike.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/9/9d/Birds_of_Sweden_2016_46.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/3/3b/Cygnus-cygnus.png",
-            "https://upload.wikimedia.org/wikipedia/commons/9/94/Cygnus_cygnus_EM1B9491_%2833952164093%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/9e/Cygnus_cygnus_MHNT.ZOO.2010.11.12.1.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/9/94/Cygnus_cygnus_EM1B9491_%2833952164093%29.jpg"
+        ],
+        "scientificName": "Cygnus cygnus"
     },
     {
         "name": "Kanadagås",
@@ -779,9 +787,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/7/74/Canadagoose.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/e/e7/Branta_canadensis1.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/3/3a/Branta_canadensis_9097_%2814013096937%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/d/d0/Branta_canadensis_DSC03372.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/1/1f/Branta_canadensis_MHNT.ZOO.2010.11.13.6.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/d/d0/Branta_canadensis_DSC03372.JPG"
+        ],
+        "scientificName": "Branta canadensis"
     },
     {
         "name": "Vitkindad gås",
@@ -795,24 +803,24 @@
             "https://upload.wikimedia.org/wikipedia/commons/9/94/Barnacle_gooses_%28brandganzen%29_at_the_IJsselriver_foreland._lovely_winterscenery_-_panoramio.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/a/a4/BrantaLeucopsisFilghtB.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/4/42/Branta_leucopsis_EM1A2624_%2827349357341%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/88/Branta_leucopsis_EM1B9676_%2834375189060%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/a/ab/Branta_leucopsis_MHNT.ZOO.2010.11.14.1.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/8/88/Branta_leucopsis_EM1B9676_%2834375189060%29.jpg"
+        ],
+        "scientificName": "Branta leucopsis"
     },
     {
-        "name": "Häger",
-        "difficulty": "easy",
         "confusionSpecies": [
             "Trana",
             "Storspov",
             "Kohäger"
         ],
+        "difficulty": "easy",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/0/0b/Lightmatter_greatblueheron2.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/5/57/Ardea_cinerea_near_Vaxholm%2C_Sweden_1_2013.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/d/d0/Gr%C3%A5h%C3%A4ger_%28Ardea_cinerea%29_in_2020_%281_av_2%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/1/10/Heron_range.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/d/d0/Gr%C3%A5h%C3%A4ger_%28Ardea_cinerea%29_in_2020_%281_av_2%29.jpg"
+        ],
+        "name": "Gråhäger",
+        "scientificName": "Ardea cinerea"
     },
     {
         "name": "Trana",
@@ -826,9 +834,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/e/ed/Grus_grus_5_%28Marek_Szczepanek%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/d/d1/Common_Crane-Mindaugas_Urbonas-1.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/2/23/Grus_grus_2_%28Marek_Szczepanek%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/d/da/Grus_grus_EM1B2076_%2834851497670%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/a/a7/Grus_grus_egg_-_Niitv%C3%A4lja_bog.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/d/da/Grus_grus_EM1B2076_%2834851497670%29.jpg"
+        ],
+        "scientificName": "Grus grus"
     },
     {
         "name": "Ormvråk",
@@ -841,10 +849,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/b/bc/Common_Buzzard_%28Steppe_Buzzard%29%2C_Buteo_buteo_vulpinus%2C_on_a_fence_along_the_R42%2C_Gauteng%2C_South_Africa_%2832884491105%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/8/8b/Buteo_buteo_4_%28Marek_Szczepanek%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b4/Buteo_buteo_EM1B3751_%2835487488151%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/f/fd/Buteo_buteo_MHNT.ZOO.2010.11.89.1.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/6/63/Buteo_buteo_distribution_map.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/b/b4/Buteo_buteo_EM1B3751_%2835487488151%29.jpg"
+        ],
+        "scientificName": "Buteo buteo"
     },
     {
         "name": "Fjällvråk",
@@ -857,10 +864,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/9/90/Buteo_lagopus_rock.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/7/7e/Buteo_lagopus%2C_Terelj_NP%2C_Mongolia.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/4/4e/Buteo_lagopus_29289.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/1/1e/Buteo_lagopus_MHNT.ZOO.2010.11.90.10.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/e6/Buteo_lagopus_distribution_map.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/4/4e/Buteo_lagopus_29289.JPG"
+        ],
+        "scientificName": "Buteo lagopus"
     },
     {
         "name": "Kungsörn",
@@ -873,10 +879,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/0/0d/Maakotka_%28Aquila_chrysaetos%29_by_Jarkko_J%C3%A4rvinen_%28crop%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/8/89/Aquila_chrysaetos_1_%28Bohu%C5%A1_%C4%8C%C3%AD%C4%8Del%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/0/04/Aquila_chrysaetos_MHNT.ZOO.2010.11.88.3.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/1/1d/Aquila_chrysaetos_USFWS.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/89/Aquila_chrysaetos_distribution_map.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/1/1d/Aquila_chrysaetos_USFWS.jpg"
+        ],
+        "scientificName": "Aquila chrysaetos"
     },
     {
         "name": "Tornfalk",
@@ -890,9 +895,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/b/bf/Turmfalke_fd_%283%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/8/88/Common-Kestrel-3.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/5/55/Common-Kestrel.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/24/Common_kestrel_falco_tinnunculus.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/81/FalcoTinnunculusIUCNver2019-2.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/2/24/Common_kestrel_falco_tinnunculus.jpg"
+        ],
+        "scientificName": "Falco tinnunculus"
     },
     {
         "name": "Duvhök",
@@ -905,10 +910,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/9/9c/Accipiter_gentilis_by_Iosto_Doneddu.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/0/0b/Acc_Sonnenallee.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/4/4e/Acc_nest.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/4/46/AccipiterGentilis.png",
             "https://upload.wikimedia.org/wikipedia/commons/f/f1/Accipiter_gentilis_-Fife%2C_Scotland-8.jpg"
-        ]
+        ],
+        "scientificName": "Accipiter gentilis"
     },
     {
         "name": "Fasan",
@@ -921,10 +925,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/d/d7/Phasianus_colchicus_2_tom_%28Lukasz_Lukasik%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/6/69/Fasan.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/9e/Phasianus_colchicus_1_%28Marek_Szczepanek%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/98/Phasianus_colchicus_MHNT.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/ea/Phasianus_colchicus_distribution.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/9/9e/Phasianus_colchicus_1_%28Marek_Szczepanek%29.jpg"
+        ],
+        "scientificName": "Phasianus colchicus"
     },
     {
         "name": "Orre",
@@ -936,11 +939,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/5/5a/Orrtuppen.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/d/d3/Black_Grouse_Lyrurus_tetrix_distribution_map.png",
-            "https://upload.wikimedia.org/wikipedia/commons/a/ad/Blackgrouseburrow.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/0/0a/Teeri.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/5d/T%C3%A9tras_lyre_MHNT.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/5/56/016_Wild_Black_Grouse_Riederalp_Switzerland_Photo_by_Giles_Laurent.jpg"
+        ],
+        "scientificName": "Lyrurus tetrix"
     },
     {
         "name": "Tjäder",
@@ -953,10 +955,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/b/ba/David_Palmer_Capercaillie.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/a/a4/Capercaillie_Lomvi_2004.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/7f/Grand_T%C3%A9tra_MHNT.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b5/Grand_T%C3%A9tras_MHNT.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/6/6d/Tjader_hona.jpg"
-        ]
+        ],
+        "scientificName": "Tetrao urogallus"
     },
     {
         "name": "Sothöna",
@@ -972,7 +973,8 @@
             "https://upload.wikimedia.org/wikipedia/commons/c/c0/Folaga.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/8/81/Fulica_atra_-Vaxholm%2C_Sweden_-nest-8.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/8/81/Fulica_atra_IMG_8280.jpg"
-        ]
+        ],
+        "scientificName": "Fulica atra"
     },
     {
         "name": "Rörhöna",
@@ -985,10 +987,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/e/ec/Flickr_-_Rainbirder_-_Moorhen%28Gallinula_chloropus%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/b/bf/Flickr_-_don_macauley_-_Moorhen_and_Chick.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/5f/Gallinula_chloropus_MHNT.ZOO.2010.11.67.1.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/86/Gallinula_chloropus_distribution_map.png",
             "https://upload.wikimedia.org/wikipedia/commons/0/04/R%C3%B6rh%C3%B6na_%28Gallinula_chloropus%29_-_Ystad-2021.jpg"
-        ]
+        ],
+        "scientificName": "Gallinula chloropus"
     },
     {
         "name": "Strandskata",
@@ -1001,10 +1002,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/5/51/Haematopus_ostralegus_He.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/4/41/Eurasian_Oystercatcher_Haematopus_ostralegus.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/80/Faroe_stamp_023_oyster_catcher.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b4/Faroe_stamp_421_bird_eggs_oystercatcher.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/b/b8/Flickr_-_Rainbirder_-_drenched_Oystercatcher_%28Haematopus_ostralegus%29.jpg"
-        ]
+        ],
+        "scientificName": "Haematopus ostralegus"
     },
     {
         "name": "Tofsvipa",
@@ -1017,10 +1017,10 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/2/2f/Northern-Lapwing-Vanellus-vanellus.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/c/c4/Birds_of_Sweden_2016_45.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/27/DistributionVanellus.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/e/e9/Keichwa_01.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/c/c2/Tofsvipa_%28Vanellus_vanellus%29_-_2017_-Ystad.jpg"
-        ]
+        ],
+        "scientificName": "Vanellus vanellus"
     },
     {
         "name": "Rödbena",
@@ -1033,10 +1033,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/4/4e/Common_Redshank_Tringa_totanus.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/f/f3/Rotschenkel_%28Tringa_totanus%29_01.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/7c/TringaTotanusIUCN2019_2.png",
-            "https://upload.wikimedia.org/wikipedia/commons/1/12/Tringa_totanus_totanus_MHNT.ZOO.2010.11.118.6.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/e/ea/Vadare-Gluttsn%C3%A4ppa_%26_R%C3%B6dbena_-_Ystad-2020.jpg"
-        ]
+        ],
+        "scientificName": "Tringa totanus"
     },
     {
         "name": "Grönbena",
@@ -1050,9 +1049,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/7/70/Tringa_glareola_P4279182.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/d/d4/Tringa_glareola_-_Laem_Phak_Bia.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/1/1f/Tringa_glareola_3_%28Marek_Szczepanek%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/d/d9/Tringa_glareola_MHNT.ZOO.2010.11.117.1.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/c/ce/Wood_Sandpiper_%28Non-breeding%29_near_Hodal_I_IMG_9633.jpg"
-        ]
+        ],
+        "scientificName": "Tringa glareola"
     },
     {
         "name": "Storspov",
@@ -1064,11 +1063,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/0/09/Curlew_%28Numenius_arquata%29_%2812%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/0/0a/Eggs_Numenius_arquata.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/92/NumeniusArquata.png",
             "https://upload.wikimedia.org/wikipedia/commons/f/fd/Numenius_arquata_-_Pak_Thale.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/1/13/Numenius_arquata_Gylfinir.jpg"
-        ]
+        ],
+        "scientificName": "Numenius arquata"
     },
     {
         "name": "Morkulla",
@@ -1080,11 +1078,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/d/d2/Scolopax_rusticola_-_Doi_Inthanon.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/8e/ScolopaxRusticolaIUCNver2019-2.png",
-            "https://upload.wikimedia.org/wikipedia/commons/f/f4/Scolopax_rusticola_rusticola_MHNT.ZOO.2010.11.116.8.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/9/9c/Woodcock_%28Scolopax_rusticola%29_-_geograph.org.uk_-_1036177.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/1/1c/Woodcock_earthworm.jpg"
-        ]
+        ],
+        "scientificName": "Scolopax rusticola"
     },
     {
         "name": "Enkelbeckasin",
@@ -1097,10 +1094,10 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/1/1b/Her%C3%AEsorik.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/8/82/Common_snipe_%28Gallinago_gallinago%29_in_courtship_flight.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/51/GallinagoGallinagoIUCNver2019-2.png",
             "https://upload.wikimedia.org/wikipedia/commons/2/28/Gallinago_gallinago_-Iceland_-two-8.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/2/2e/Gallinago_gallinago_3_%28Marek_Szczepanek%29.jpg"
-        ]
+        ],
+        "scientificName": "Gallinago gallinago"
     },
     {
         "name": "Ringduva",
@@ -1112,23 +1109,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/6/63/Columba_palumbus_1_%28Marek_Szczepanek%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/8b/Columba-palumbus-dist.png",
             "https://upload.wikimedia.org/wikipedia/commons/f/fe/Columba_palumbus_-twig_in_beak-8.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/6/6f/Houtduif_jong_%28Columba_palumbus_young_bird%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/a/a4/Houtduif_kop_11-01_Schier.jpg"
-        ]
-    },
-    {
-        "name": "Tamduva",
-        "difficulty": "easy",
-        "confusionSpecies": [
-            "Ringduva",
-            "Turkduva",
-            "Turturduva"
         ],
-        "images": [
-            "https://upload.wikimedia.org/wikipedia/commons/2/28/LA2-NSRW-3-0536.jpg"
-        ]
+        "scientificName": "Columba palumbus"
     },
     {
         "name": "Turkduva",
@@ -1142,9 +1126,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/8/84/Collared_Dove_Streptopelia_decaocto_by_Dr_Raju_Kasambe_1.JPG",
             "https://upload.wikimedia.org/wikipedia/commons/1/12/Collared_Dove_-upper_body_profile-8.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/a/a4/Streptopelia_decaocto_-Gran_Canaria%2C_Canary_Islands%2C_Spain_-juvenile-8.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/0/06/Streptopelia_decaocto_-balcony_-two-8.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/29/Streptopelia_decaocto_range_map.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/0/06/Streptopelia_decaocto_-balcony_-two-8.jpg"
+        ],
+        "scientificName": "Streptopelia decaocto"
     },
     {
         "name": "Gök",
@@ -1156,11 +1140,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/e/e8/Cuculus_canorus2.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/2b/Cuculus_canorus.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/f/f4/Cuculus_canorus_2.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cuculus_canorus_bangsi_MHNT.ZOO.2010.11.149.13.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/1/11/Cuculus_canorus_canorus_MHNT.ZOO.2010.11.149.48.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/6/67/B%C3%B6senbechhofen_Weiher_Kuckuck_Cuculus_canorus-20240608-RM-170659.jpg"
+        ],
+        "scientificName": "Cuculus canorus"
     },
     {
         "name": "Kattuggla",
@@ -1172,11 +1155,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/d/d9/Waldkauz-Strix_aluco.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/f/fa/Epping_Forest_3.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/1/14/Kattuggle%C3%A4gg.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/2/21/R%C3%B6telmaus_I.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/0/08/StrixAlucoIUCN.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/d/de/2018-08-17_CZ_Praha_01%2C_Pra%C5%BEsk%C3%BD_hrad%2C_Strix_aluco_%28%3F%29_%2850257917747%29.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/0/02/Poll_de_gamar%C3%BAs_eurasi%C3%A0tic_%28Strix_aluco%29.jpg"
+        ],
+        "scientificName": "Strix aluco"
     },
     {
         "name": "Hornuggla",
@@ -1188,11 +1170,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/9/96/Hornugle_%28_Asio_otus%29.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/d/dc/Asio_otus_distribution_map.png",
-            "https://upload.wikimedia.org/wikipedia/commons/f/f2/Asio_otus_otus_MHNT.ZOO.2010.11.155.3.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/a/ac/Hornuggla_-_handpennor.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/c/c8/Long-eared_Owl_%28Asio_otus%29%2C_Haroldswick_-_geograph.org.uk_-_4348046.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/c/c8/Long-eared_Owl_%28Asio_otus%29%2C_Haroldswick_-_geograph.org.uk_-_4348046.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/1/1f/Anstarren_003_2018_05_15.jpg"
+        ],
+        "scientificName": "Asio otus"
     },
     {
         "name": "Berguv",
@@ -1205,10 +1186,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/d/d2/Uhu-muc.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/c/ca/Bubo_bubo_1_%28Martin_Mecnarowski%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/0/0a/Bubo_bubo_bubo_MHNT.ZOO.2010.11.157.1.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/f/f2/Bubo_bubo_distribution_map.png",
             "https://upload.wikimedia.org/wikipedia/commons/8/8d/Bubo_bubo_portrait.jpg"
-        ]
+        ],
+        "scientificName": "Bubo bubo"
     },
     {
         "name": "Sparvuggla",
@@ -1220,11 +1200,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/0/0d/Eurasian_Pygmy_Owl_by_Mattias_Bj%C3%B6rkman.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/f/f4/Glaucidium_passerinum-chick.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/f/f2/Glaucidium_passerinum-chicks2.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/6/6e/Glaucidium_passerinumRB.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/d/de/Glaucidium_passerinum_MHNT.ZOO.2010.11.2.6.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/8/8d/Civetta_nana_autunnale_%28Glaucidium_passerinum%29.jpg"
+        ],
+        "scientificName": "Glaucidium passerinum"
     },
     {
         "name": "Gröngöling",
@@ -1240,7 +1219,8 @@
             "https://upload.wikimedia.org/wikipedia/commons/e/e6/Birds_through_the_year_%286026042034%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/b/b1/Levaillant%27s_Woodpecker_-_Oukaimeden_Marocco_07_6526.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/0/0b/PicVert_Femelle_et_Jeune-Remy_BPL.jpg"
-        ]
+        ],
+        "scientificName": "Picus viridis"
     },
     {
         "name": "Spillkråka",
@@ -1252,11 +1232,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/d/d1/BlackWoods.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b0/Dryocopus_martius_02.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/4/4e/Dryocopus_martius_distr.PNG",
-            "https://upload.wikimedia.org/wikipedia/commons/9/99/Dryocopus_martius_pinetorum_MHNT.ZOO.2010.11.164.6.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/a/a1/Illustration-page58-Sagobok_f%C3%B6r_barn_djvu.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/5/51/Black_Woodpecker_%28Dryocopus_martius%29%2C_Parc_de_Woluw%C3%A9%2C_Brussels_1.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/3/39/Black_Woodpecker_%28Dryocopus_martius%29.jpg"
+        ],
+        "scientificName": "Dryocopus martius"
     },
     {
         "name": "Mindre hackspett",
@@ -1268,11 +1247,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/3/33/DendrocoposMinorNaturalHabitat.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/3/37/Dendrocopos_minor_distr.png",
-            "https://upload.wikimedia.org/wikipedia/commons/9/98/Dendrocopos_minor_hortorum_MHNT_ZOO_2010_11_162_HdB_Bois_de_Boulogne.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/1/16/Dendrocopos_minor_mushrooms_tree_brok_3_beentree.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/2/24/PicoidesMinorBack.jpg"
-        ]
+        ],
+        "scientificName": "Dryobates minor"
     },
     {
         "name": "Ladusvala",
@@ -1288,7 +1266,8 @@
             "https://upload.wikimedia.org/wikipedia/commons/a/a6/Barn_Swallow_%28Hirundo_rustica%29_in_Kolkata_W_IMG_3419.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/8/8e/Barn_Swallow_800.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/d/d4/Chicks_swallow.jpg"
-        ]
+        ],
+        "scientificName": "Hirundo rustica"
     },
     {
         "name": "Backsvala",
@@ -1302,9 +1281,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/0/01/Bankswallowhampshire.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/8/89/Backsvala_-_%28Riparia_riparia%29_-_Nest_-_Ystad-2021.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/c/c5/Backsvala_-_Riparia_riparia.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/c/ca/Bank_Swallow.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/1/1e/Brutroehre_Riparia_riparia.JPG"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/c/ca/Bank_Swallow.jpg"
+        ],
+        "scientificName": "Riparia riparia"
     },
     {
         "name": "Trädpiplärka",
@@ -1316,11 +1295,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/7/71/Anthus_trivialis_vogelartinfo_chris_romeiks_CHR4025.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/6/65/Anthus_trivialis_distr.png",
-            "https://upload.wikimedia.org/wikipedia/commons/5/5e/Anthus_trivialis_trivialis_MHNT.ZOO.2010.11.204.26.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/8/81/Baumpieper_%28Anthus_trivialis%29%2C_Kappertzvenn_bei_M%C3%BCrringen%2C_Ostbelgien_%283939066668%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/4/4a/Cuculus_canorus_canorus_MHNT.ZOO.2010.11.150.18.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/0/0b/2015-04-21_Anthus_trivialis%2C_Abernethy_Forest_1.jpg"
+        ],
+        "scientificName": "Anthus trivialis"
     },
     {
         "name": "Forsärla",
@@ -1334,9 +1312,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/9/9c/GreyWagtail_Kent.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/7/77/Alpispa_%28Motacilla_cinerea_canariensis%29%E2%99%82.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/3/3d/Grey_Wagtail_Juv_160504W.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/3/35/MotacillaCinereaDistributionMapIUCNv8_2.png",
             "https://upload.wikimedia.org/wikipedia/commons/3/37/Motacilla_cinerea_%28Grey_Wagtail%29_am.jpg"
-        ]
+        ],
+        "scientificName": "Motacilla cinerea"
     },
     {
         "name": "Gulärla",
@@ -1349,10 +1327,10 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/1/13/Yellow_wagtail.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/7/74/Black-headed_wagtail.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/a/a7/Cuculus_canorus_canorus_MHNT.ZOO.2010.11.150.44.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/7/72/Yellow_Wagtail_%28Male-_beema_race%29_Im_IMG_9617.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/2/25/Yellow_wagtail_%28Female-_melanogrisea_race%29_at_Kolkata_I_IMG_4681.jpg"
-        ]
+        ],
+        "scientificName": "Motacilla flava"
     },
     {
         "name": "Sidensvans",
@@ -1366,9 +1344,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/e/ee/Bombycilla_garrulus_1_%28Martin_Mecnarowski%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/d/d1/Bohemian_Wax_Wing.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/d/d5/Bombycilla_garrulus_9625_%2830316741372%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/27/Bombycillagarrulusmap2.png",
             "https://upload.wikimedia.org/wikipedia/commons/d/d1/Bohemian_Wax_Wing.jpg"
-        ]
+        ],
+        "scientificName": "Bombycilla garrulus"
     },
     {
         "name": "Strömstare",
@@ -1380,11 +1358,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/5/52/Stromstare2.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/c/c0/Cinclus_cinclus01_distr-2.png",
             "https://upload.wikimedia.org/wikipedia/commons/f/f5/Cinclus_cinclus_-Kirkcudbright%2C_Scotland-8.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/6/67/Cinclus_cinclus_MHNT.ZOO.2010.11.185.1.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/8/8b/FFH_Beuster_-_Wasseramsel_%287%29.jpg"
-        ]
+        ],
+        "scientificName": "Cinclus cinclus"
     },
     {
         "name": "Järnsparv",
@@ -1396,11 +1373,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/4/4d/Dunnock_%285636073724%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/21/Cuculus_canorus_canorus_MHNT.ZOO.2010.11.149.30.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/d/df/Dunnock_%28Hedge_Sparrow%29_Nest_11-05-10_%284602216676%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/7/75/Dunnock_-_England_S4E4120_%2817017125677%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/3/33/PrunellaModularisIUCN.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/1/13/Dunnock_%28Prunella_modularis%29.jpg"
+        ],
+        "scientificName": "Prunella modularis"
     },
     {
         "name": "Näktergal",
@@ -1413,10 +1389,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/f/fb/%D0%92%D0%BE%D1%81%D1%82%D0%BE%D1%87%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%BB%D0%BE%D0%B2%D0%B5%D0%B9_%28Luscinia_luscinia%29%2C_%D0%91%D0%B8%D1%82%D1%86%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D1%81.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/b/b8/Luscinia_luscinia_Biebrza_National_Park.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/6/67/Luscinia_luscinia_MHNT.ZOO.2010.11.193.1.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/56/Luscinia_luscinia_range_map.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/a/a7/Small_Sketch_of_Owl.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/a/a7/Bluethroat_%28Luscinia_svecica%29_at_Ichkeul_NP.jpg"
+        ],
+        "scientificName": "Luscinia luscinia"
     },
     {
         "name": "Svart rödstjärt",
@@ -1429,10 +1404,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/d/d9/Colirrojotizon.JPG",
             "https://upload.wikimedia.org/wikipedia/commons/2/24/Black_Redstart_%28Phoenicurus_ochruros%29_at_Sindhrot_near_Vadodara%2C_Gujrat_Pix_119.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/55/DistributionBlackRedstart.png",
-            "https://upload.wikimedia.org/wikipedia/commons/6/61/Phoenicurus_ochruros_female.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/53/Phoenicurus_ochruros_gibraltariensis_MHNT.ZOO.2010.11.194.14.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/6/61/Phoenicurus_ochruros_female.jpg"
+        ],
+        "scientificName": "Phoenicurus ochruros"
     },
     {
         "name": "Stenskvätta",
@@ -1445,9 +1419,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/d/dd/Oenanthe_oenanthe_-_Northern_Wheatear_-_Kuyrukkakan_08.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/a/a0/Nonbreeding_Northern_Wheatear.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/8b/Oenanthe_oenanthe_oenanthe_MHNT.ZOO.2010.11.192.21.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/6/6f/Stenskv%C3%A4tta_-_Oenanthe_oenanthe.jpg"
-        ]
+        ],
+        "scientificName": "Oenanthe oenanthe"
     },
     {
         "name": "Buskskvätta",
@@ -1460,10 +1434,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/5/5c/Saxicola_rubetra_-Belgium_-male-8.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/a/ae/Buskskvett_hunn%2C_Whinchat_female_from_Lista%2C_Norway.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/e/e5/Saxicola_rubetra%2C_IUCN.png",
-            "https://upload.wikimedia.org/wikipedia/commons/2/20/Saxicola_rubetra_%2834637505604%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/79/Saxicola_rubetra_MHNT.ZOO.2010.11.192.1.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/2/20/Saxicola_rubetra_%2834637505604%29.jpg"
+        ],
+        "scientificName": "Saxicola rubetra"
     },
     {
         "name": "Ringtrast",
@@ -1479,7 +1452,8 @@
             "https://upload.wikimedia.org/wikipedia/commons/d/d2/Beflijster-1_%2828031768723%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/9/94/Ring_Ouzel.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/1/1e/Turdus_torquatus%2C_Spain_5.jpg"
-        ]
+        ],
+        "scientificName": "Turdus torquatus"
     },
     {
         "name": "Björktrast",
@@ -1495,7 +1469,8 @@
             "https://upload.wikimedia.org/wikipedia/commons/f/fd/Birds_of_Sweden_2016_32.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/4/46/Fieldfare_3.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/1/1d/Fieldfare_aka_Turdus_pilaris.jpg"
-        ]
+        ],
+        "scientificName": "Turdus pilaris"
     },
     {
         "name": "Taltrast",
@@ -1507,11 +1482,9 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/1/1e/%D0%9F%D0%B5%D0%B2%D1%87%D0%B8%D0%B9_%D0%B4%D1%80%D0%BE%D0%B7%D0%B4_%D0%BD%D0%B0_%D0%BF%D0%B5%D0%BD%D1%8C%D0%BA%D0%B5_%28Turdus_philomelos%29%2C_%D0%91%D0%B8%D1%82%D1%86%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D1%81.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/7e/2018.03.20.-03-Mannheim-Vogelstang--Singdrossel.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/8d/Bruno_Liljefors_-_S%C3%A5ngtrasten_1888.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/23/Lithuania-1992-Bill-10-Reverse.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/8f/Philomelos81_24.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/7/7e/2018.03.20.-03-Mannheim-Vogelstang--Singdrossel.jpg"
+        ],
+        "scientificName": "Turdus philomelos"
     },
     {
         "name": "Rödvingetrast",
@@ -1524,10 +1497,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/d/df/Flickr_-_Rainbirder_-_Redwing_%28Turdus_iliacus%29_in_the_rain.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/c/c1/Redwing_Turdus_iliacus.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/d/d8/Redwing_nest.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/c/c6/Redwing_on_rock_by_Bruce_McAdam.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/3/3c/TurdusIliacusIUCNver2020-1.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/c/c6/Redwing_on_rock_by_Bruce_McAdam.jpg"
+        ],
+        "scientificName": "Turdus iliacus"
     },
     {
         "name": "Lövsångare",
@@ -1540,10 +1512,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/e/e5/Flickr_-_Rainbirder_-_Willow_Warbler_%28Phylloscopus_trochilus%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/8/81/Fitis.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/9/91/Fitis_%2813901013023%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/93/L%C3%B6vs%C3%A5ngarungar0001.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/1/10/Phylloscopus_trochilus_MHNT.ZOO.2010.11.202.16.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/9/91/Fitis_%2813901013023%29.jpg"
+        ],
+        "scientificName": "Phylloscopus trochilus"
     },
     {
         "name": "Gransångare",
@@ -1557,9 +1528,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/c/cc/Chiffchaff_-_Phylloscopus_collybita.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/9/99/Chiffchaff_Phylloscopus_collybita_3.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/a/a4/Common_Chiffchaff_%28Phylloscopus_collybita%29_in_Delhi_W_Malaysia_035.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/4/4f/Phylloscopus_collybita.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/98/Phylloscopus_collybita.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/4/4f/Phylloscopus_collybita.jpg"
+        ],
+        "scientificName": "Phylloscopus collybita"
     },
     {
         "name": "Svarthätta",
@@ -1571,11 +1542,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/1/18/Blackcap_-_sylvia_atricapilla_by_Tony_Smith_%28small%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/a/ac/Cuculus_canorus_bangsi_MHNT.ZOO.2010.11.150.31.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/1/12/SylviaAtricapillaIUCNver2018_2.png",
-            "https://upload.wikimedia.org/wikipedia/commons/a/a9/Sylvia_atricapilla_MHNT_232_Souk-_Ahras_Alg%C3%A9rie.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/59/Sylvia_atricapilla_male.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/5/59/Sylvia_atricapilla_male.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/2/22/Blackcap_%28Sylvia_atricapilla%29_female_ringed_Malta.jpg"
+        ],
+        "scientificName": "Sylvia atricapilla"
     },
     {
         "name": "Trädgårdssångare",
@@ -1587,11 +1557,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/0/07/Sylvia_borin_%28%C3%96rebro_County%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/0/09/Cuculus_canorus_canorus_MHNT.ZOO.2010.11.150.37.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/9/9b/Flickr_-_Rainbirder_-_Garden_Warbler_%28Sylvia_borin%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/bb/Garden_Warbler%2C_UNESCO_Biosphere_Reserve_Swabian_Alb%2C_Germany.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/4/49/SylviaBorinIUCN.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/b/bb/Garden_Warbler%2C_UNESCO_Biosphere_Reserve_Swabian_Alb%2C_Germany.jpg"
+        ],
+        "scientificName": "Sylvia borin"
     },
     {
         "name": "Törnsångare",
@@ -1604,10 +1573,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/9/91/Common_Whitethroat.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/6/69/Common_whitethroat_%28Sylvia_communis%29_female.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b4/Cuculus_canorus_canorus_MHNT.ZOO.2010.11.150.38.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/a/a4/Nederlandsche_vogelen_%28KB%29_-_Sylvia_communis_%28096b%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/90/SylviaCommunisIUCN2019-3.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/9/98/Common_Whitethroat._Sylvia_communis_%2832483767998%29.jpg"
+        ],
+        "scientificName": "Curruca communis"
     },
     {
         "name": "Rörsångare",
@@ -1619,11 +1587,9 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/0/0f/Acrocephalus_scirpaceus_vogelartinfo_chris_romeiks_R7F6188.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/4/46/Acrocephalus_scirpaceus_MHNT_323_Larache_MAroc_RdN.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/4/40/Acrocephalus_scirpaceus_Vlaskop.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/3/33/Cuculus_canorus_canorus_MHNT.ZOO.2010.11.149.14.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b7/Reed_Warbler_from_the_Crossley_ID_Guide_Britain_and_Ireland.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/4/40/Acrocephalus_scirpaceus_Vlaskop.jpg"
+        ],
+        "scientificName": "Acrocephalus scirpaceus"
     },
     {
         "name": "Sävsångare",
@@ -1639,7 +1605,8 @@
             "https://upload.wikimedia.org/wikipedia/commons/a/ab/Acrocephalus_schoenobaenus_-Sweden-8_%281%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/7/76/Acrocephalus_schoenobaenus_1948.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/1/12/Acrocephalus_schoenobaenus_3_%28Marek_Szczepanek%29.jpg"
-        ]
+        ],
+        "scientificName": "Acrocephalus schoenobaenus"
     },
     {
         "name": "Kungsfågel",
@@ -1651,11 +1618,9 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/3/3b/Regulus_regulus_60North_cropped.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/0/0e/A_Natural_History_of_the_Nests_and_Eggs_of_British_Birds_-Goldcrest_-plate_132-cropped.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/d/df/Abies_alba_Skalit%C3%A9.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/0/0c/John_o%27Groats_lighthouse_fog_1.jpeg",
             "https://upload.wikimedia.org/wikipedia/commons/7/7a/Landsort2011_062.JPG"
-        ]
+        ],
+        "scientificName": "Regulus regulus"
     },
     {
         "name": "Svartvit flugsnappare",
@@ -1667,11 +1632,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/9/9c/European_pied_flycatcher_%28cropped%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/56/FicedulaHypoleucaIUCN2019-3.png",
-            "https://upload.wikimedia.org/wikipedia/commons/a/a1/Ficedula_hypoleuca-female.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/e3/Ficedula_speculigera_MHNT_232_Oued_B%C3%A9char_Alg%C3%A9rie.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/0/02/Ficedula_hypoleuca_NRM.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/0/02/Ficedula_hypoleuca_NRM.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/d/d5/Balia_nera_%28Ficedula_hypoleuca%29_-_European_pied_flycatcher%2C_Milano%2C_Italia%2C_09.2018.jpg"
+        ],
+        "scientificName": "Ficedula hypoleuca"
     },
     {
         "name": "Grå flugsnappare",
@@ -1683,11 +1647,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/b/bc/M%C3%AA%C5%9Fgir%C3%AA_deqdeqok%C3%AE.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/20/Cuculus_canorus_canorus_MHNT.ZOO.2010.11.150.43.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/8/84/LBT182%28loz%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/d/d3/Mediterranean_Flycatcher_Muscicapa_tyrrhenica%2C_Sardinia_%285811996325%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/2e/MuscicapaStriataIUCN2019-3.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/d/d3/Mediterranean_Flycatcher_Muscicapa_tyrrhenica%2C_Sardinia_%285811996325%29.jpg"
+        ],
+        "scientificName": "Muscicapa striata"
     },
     {
         "name": "Svartmes",
@@ -1700,10 +1663,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/b/b1/Coal_tit%2C_Lista%2C_Norway_27_February_2015.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/b/b6/2017.01.27.-18-Paradiski-La_Plagne-Champagny-en-Vanoise--Tannenmeise.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/6/67/Blue_Tit_and_Coal_Tit_%286715155445%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/82/Coal_Tit_%28_Cincia_Mora_%29_-_Val_d%27Aosta_-_Italy_S4E4594_%2816948185360%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/0/0b/PeriparusAterIUCN2018_2.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/8/82/Coal_Tit_%28_Cincia_Mora_%29_-_Val_d%27Aosta_-_Italy_S4E4594_%2816948185360%29.jpg"
+        ],
+        "scientificName": "Periparus ater"
     },
     {
         "name": "Tofsmes",
@@ -1715,11 +1677,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/8/87/Crested_tit_%288750219915%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/a/a6/Lophophanes_cristatus_MHNT.ZOO.2010.11.181.1.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/9f/Lophophanes_cristatus_distribution_map.png",
             "https://upload.wikimedia.org/wikipedia/commons/4/4b/Parus_cristatus_czubatka_AM.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/8/81/S%C3%BDkora_paruk%C3%A1%C5%99ka.JPG"
-        ]
+        ],
+        "scientificName": "Lophophanes cristatus"
     },
     {
         "name": "Entita",
@@ -1733,9 +1694,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/7/76/Parus_palustris01.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/2/2b/Parus_montanus_NRM.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/6/68/Parus_palustris.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/be/Poecile_palustris_2769.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/22/Poecile_palustris_MWNH_1422.JPG"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/b/be/Poecile_palustris_2769.jpg"
+        ],
+        "scientificName": "Poecile palustris"
     },
     {
         "name": "Talltita",
@@ -1748,10 +1709,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/a/ac/Poecile_Montanus_Kittila_20120307.JPG",
             "https://upload.wikimedia.org/wikipedia/commons/b/b3/Parus_atricapillus_1_%28Marek_Szczepanek%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/72/Poecile_montanus_borealis_MHNT.ZOO.2010.11.179.2.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/ea/Poecile_montanus_distribution_map.png",
             "https://upload.wikimedia.org/wikipedia/commons/1/13/Poecile_montanus_kleinschmidti.jpg"
-        ]
+        ],
+        "scientificName": "Poecile montanus"
     },
     {
         "name": "Trädkrypare",
@@ -1763,11 +1723,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/6/6b/Treecreeper_%288750185607%29_%28cropped%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/78/A_Formica_rufa_sideview.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/a/ae/Boomkruiper1.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/90/Certhia_familiaris.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/9d/Certhia_familiaris_Certhia_hodgsoni.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/9/90/Certhia_familiaris.jpg"
+        ],
+        "scientificName": "Certhia familiaris"
     },
     {
         "name": "Törnskata",
@@ -1779,11 +1738,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/1/1c/Alcaud%C3%B3n_dorsirrojo.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/0/06/Cuculus_canorus_canorus_MHNT.ZOO.2010.11.150.40.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b7/Lanius_collurio_MHNT.ZOO.2010.11.214.Le_Mon%C3%AAtier-les-Bains.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/8a/NT_map.png",
-            "https://upload.wikimedia.org/wikipedia/commons/a/ad/T%C3%B6rnskata-Matf%C3%B6rr%C3%A5d-Ystad-2015.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/c/cb/Grauwe_klauwier_-_red-backed_shrike_-_Lanius_collurio_2.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/a/a2/Grauwe_klauwier_-_red-backed_shrike_-_Lanius_collurio_3.jpg"
+        ],
+        "scientificName": "Lanius collurio"
     },
     {
         "name": "Varfågel",
@@ -1799,7 +1757,8 @@
             "https://upload.wikimedia.org/wikipedia/commons/d/d3/Great_Grey_Shrike_%28Lanius_excubitor%29_%2839637539661%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/2/25/Great_Grey_Shrike_got_a_Sacred_place_at_Telangana_State_01_%28cropped%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/b/bd/Lanius_excubitor%2C_Chilham%2C_Kent_1.jpg"
-        ]
+        ],
+        "scientificName": "Lanius excubitor"
     },
     {
         "name": "Nötkråka",
@@ -1811,11 +1770,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/f/fc/Nucifraga_caryocatactes_Presov.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/e2/Map_of_distribution_of_Nucifraga_caryocatactes.png",
             "https://upload.wikimedia.org/wikipedia/commons/e/e9/Nucifraga_caryocatactes_Davos_1.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/be/Nucifraga_caryocatactes_caryocatactes_MHNT.ZOO.2010.11.170.8.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/1/1f/Nucifraga_caryocatactes_japonica.JPG"
-        ]
+        ],
+        "scientificName": "Nucifraga caryocatactes"
     },
     {
         "name": "Lavskrika",
@@ -1827,11 +1785,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/d/df/Siberian_Jay_%28Perisoreus_infaustus%29_%2813667845783%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/8e/PerisoreusInfaustusIUCNver2020-1.png",
             "https://upload.wikimedia.org/wikipedia/commons/9/98/Perisoreus_Infaustus_Kittila_2007_03_07.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/4/4a/Perisoreus_Infaustus_Kittila_2007_03_10.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b0/Perisoreus_infaustus1.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/4/4a/Perisoreus_Infaustus_Kittila_2007_03_10.JPG"
+        ],
+        "scientificName": "Perisoreus infaustus"
     },
     {
         "name": "Hämpling",
@@ -1844,10 +1801,10 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/4/40/Carduelis_cannabina_1_%28Martin_Mecnarowski%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/f/f4/Bluth%C3%A4nfling_-_Auenlandschaft_Hohenrode_HA_222_Landkreis_Schaumburg.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/3/31/Carduelis_cannabina_cannabina_MHNT_223_St_Mor%C3%A9.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/b/bd/Common_linnet_%28Linaria_cannabina_mediterranea%29_female.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/5/50/Common_linnet_%28Linaria_cannabina_mediterranea%29_juvenile.jpg"
-        ]
+        ],
+        "scientificName": "Linaria cannabina"
     },
     {
         "name": "Gråsiska",
@@ -1861,9 +1818,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/c/cb/Acanthis_flammea%2C_Kotka%2C_Finland_3.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/3/32/Acanthis_cabaret_1_East_Chevington.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/b/b6/Acanthis_cabaret_4_East_Chevington.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/f/f8/Carduelis_flammea_CT6.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/4/43/Carduelis_flammea_cabaret_MHNT.ZOO.2010.11.221_Naurois_HdB_Tolborough.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/f/f8/Carduelis_flammea_CT6.jpg"
+        ],
+        "scientificName": "Acanthis flammea"
     },
     {
         "name": "Bergfink",
@@ -1877,9 +1834,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/e/e8/Brambling_breeding_plumage.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/2/25/Bergfink_%28Fringilla_montifringilla%29_-_Ystad-2018.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/b/bd/Fringilla_montifringilla.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/c/c9/Fringilla_montifringilla_-Poland_-male-8.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/3/30/Fringilla_montifringilla_-_Kajaani_Finlande_222.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/c/c9/Fringilla_montifringilla_-Poland_-male-8.jpg"
+        ],
+        "scientificName": "Fringilla montifringilla"
     },
     {
         "name": "Stenknäck",
@@ -1893,9 +1850,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/6/67/Coccothraustes_coccothraustes_1_%28Marek_Szczepanek%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/6/67/Coccothraustes_coccothraustesMG_3778.JPG",
             "https://upload.wikimedia.org/wikipedia/commons/f/fb/Coccothraustes_coccothraustes_%28%D0%9E%D0%B1%D1%8B%D0%BA%D0%BD%D0%BE%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B4%D1%83%D0%B1%D0%BE%D0%BD%D0%BE%D1%81%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/2b/Coccothraustes_coccothraustes_2_%28Martin_Mecnarowski%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/a/a1/Coccothraustes_coccothraustes_MHNT.ZOO.2010.11_Gouvieux.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/2/2b/Coccothraustes_coccothraustes_2_%28Martin_Mecnarowski%29.jpg"
+        ],
+        "scientificName": "Coccothraustes coccothraustes"
     },
     {
         "name": "Mindre korsnäbb",
@@ -1907,10 +1864,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/4/49/Red_Crossbills_%28Male%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/0/00/LoxiaCurvirostraIUCN2019-3.png",
-            "https://upload.wikimedia.org/wikipedia/commons/d/da/Loxia_curvirostra_poliogyna_MHNT.ZOO.2010.11.220_T%C3%A9bessa.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/9b/Red_Crossbill_%28Female%29.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/9/9b/Red_Crossbill_%28Female%29.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/0/09/Common_Crossbill_%28Loxia_curvirostra%29%2C_Naltar%2C_Gilgit%2C_Pakistan_%2825766324758%29.jpg"
+        ],
+        "scientificName": "Loxia curvirostra"
     },
     {
         "name": "Rosenfink",
@@ -1922,11 +1879,11 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/2/2a/Carpodacus_erythrinus_20060623.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/20/Carpodacus_erythrinus_erythrinus_MHNT.ZOO.2010.11_Vyborg.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/6/65/Common_Rosefinch_%28Carpodacus_erythrinus%29_%2815272776354%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/1/1d/Common_Rosefinch_%28Carpodacus_erythrinus%29_%2815273582244%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/e/ec/Rosenfink_hunn.JPG"
-        ]
+        ],
+        "scientificName": "Carpodacus erythrinus"
     },
     {
         "name": "Gulhämpling",
@@ -1939,9 +1896,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/3/3e/Serin_cini_mars.JPG",
             "https://upload.wikimedia.org/wikipedia/commons/1/1e/Serin_cini.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/6/68/Serinus_serinus_01_distr.png",
-            "https://upload.wikimedia.org/wikipedia/commons/c/ce/Serinus_serinus_Nest_with_eggs.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/0/00/Abyssinian_siskin_%28Serinus_nigriceps%29_male.jpg"
+        ],
+        "scientificName": "Serinus serinus"
     },
     {
         "name": "Gulsparv",
@@ -1953,11 +1910,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/6/62/Goldammer_Emberiza_citrinella.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/e6/Accipiter_nisus_1_%28Bohu%C5%A1_%C4%8C%C3%AD%C4%8Del%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/5/5a/Emberiza_citrinella_-New_Zealand_-North_Island-8.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/94/Emberizacitronella3.png",
             "https://upload.wikimedia.org/wikipedia/commons/5/52/Gulsparv_%28Emberiza_citrinella%29_-_Ystad-2024.jpg"
-        ]
+        ],
+        "scientificName": "Emberiza citrinella"
     },
     {
         "name": "Sävsparv",
@@ -1969,11 +1925,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/9/99/Emberiza_schoeniclus_vogelartinfo_chris_romeiks_CHR1785.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/85/EmberizaSchoeniclusIUCN2019-3.png",
             "https://upload.wikimedia.org/wikipedia/commons/0/0f/EmberizaSchoeniclusNaturalHabitat.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/e5/Emberiza_schoeniclus_-Rainham_Marches%2C_near_Purfleet%2C_Essex%2C_England_-male-8.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/57/Emberiza_schoeniclus_MHNT.ZOO.2010.11.218._Br%C3%A9hal.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/e/e5/Emberiza_schoeniclus_-Rainham_Marches%2C_near_Purfleet%2C_Essex%2C_England_-male-8.jpg"
+        ],
+        "scientificName": "Emberiza schoeniclus"
     },
     {
         "name": "Ortolansparv",
@@ -1985,11 +1940,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/f/fc/Ortolan_bunting_in_Sierra_de_Guara%2C_Aragon%2C_Spain.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/9b/EmberizaHortulanaIUCN2019-3.png",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b2/Emberiza_hortulana_1.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/1/10/Emberiza_hortulana_2.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/3/31/Emberiza_hortulana_MHNT.ZOO.2010.11.217_Neschers.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/c/cd/Emberiza_hortulana%2COrtolan_bunting.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/d/df/Emberiza_hortulana_-_Kiraz_ku%C5%9Fu.jpg"
+        ],
+        "scientificName": "Emberiza hortulana"
     },
     {
         "name": "Blåkråka",
@@ -2002,10 +1956,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/f/fc/Ghiandaia_marina.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/5/5c/Coracias_garrulus_%28Coraciidae%29_%28European_Roller%29%2C_Tulcea%2C_Romania_%28cropped%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/5b/Coracias_garrulus_-_European_roller_02.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/8c/Coracias_garrulus_MHNT_ZOO_2010_11_161_Seville_HdB.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/0/0c/Coracias_garrulus_distr_new03.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/5/5b/Coracias_garrulus_-_European_roller_02.jpg"
+        ],
+        "scientificName": "Coracias garrulus"
     },
     {
         "name": "Härfågel",
@@ -2017,11 +1970,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/0/06/Upupa_epops_Madrid_01.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/ee/A_Hoopoe_-_Google_Art_Project_%28TwGUTjD1Oe6UgA%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/c/cd/Pisanello_019.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/5a/Upupa_distribution.png",
-            "https://upload.wikimedia.org/wikipedia/commons/9/94/Upupa_epops_1_Luc_Viatour.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/9/94/Upupa_epops_1_Luc_Viatour.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/e/e7/008_Eurasian_hoopoe_eating_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg"
+        ],
+        "scientificName": "Upupa epops"
     },
     {
         "name": "Bivråk",
@@ -2033,10 +1985,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/6/6d/Wespenbussard_European_honey_buzzard_Pernis_apivorus%2C_crop.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/0/0a/Pernis_apivorus_MHNT.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/3/3a/Pernis_apivorus_distr.png",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b2/Wespenbussard_Pernis_apivorus_by_A._G%C3%B6rtler_edit2.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/b/b2/Wespenbussard_Pernis_apivorus_by_A._G%C3%B6rtler_edit2.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/9/94/019_Grasshopper_buzzard_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg"
+        ],
+        "scientificName": "Pernis apivorus"
     },
     {
         "name": "Brun kärrhök",
@@ -2048,11 +2000,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/e/ea/Circus_aeruginosus_Valencia_3.jpeg",
-            "https://upload.wikimedia.org/wikipedia/commons/1/17/Circus_aeruginosus_MHNT.ZOO.2010.11.82.5.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/a/ac/Circus_aeruginosus_distribution_map.png",
             "https://upload.wikimedia.org/wikipedia/commons/9/9b/Eurasian_Marsh_Harrier_%28F%29_I2_IMG_8906.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/4/40/Eurasian_Marsh_Harrier_Circus_aeruginosus_by_Dr._Raju_Kasambe_DSCN2872_%2831%29.jpg"
-        ]
+        ],
+        "scientificName": "Circus aeruginosus"
     },
     {
         "name": "Blå kärrhök",
@@ -2065,10 +2016,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/b/bf/Circus_cyaneus%2C_Ballaugh_Curragh%2C_Isle_of_Man_1.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/6/6e/Albanella-reale-femmina.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/3/37/Circus_cyaneus_MHNT.ZOO.2010.11.83.1.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/d/de/Circus_cyaneus_distribution_map.png",
             "https://upload.wikimedia.org/wikipedia/commons/1/1e/Hen_Harrier_Pangolakha_Wildlife_Sanctuary_Sikkim_India_Nov_2016.jpg"
-        ]
+        ],
+        "scientificName": "Circus cyaneus"
     },
     {
         "name": "Pilgrimsfalk",
@@ -2081,10 +2031,10 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/9/96/Spinus-peregrine-falcon-2014-11-n017575-w.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/b/b1/Falco_peregrinus.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/93/Falco_peregrinus_MHNT.ZOO.2010.11.102.1.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/c/c0/Falco_peregrinus_Morro_Rock.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/f/f5/Falco_peregrinus_ernesti.JPG"
-        ]
+        ],
+        "scientificName": "Falco peregrinus"
     },
     {
         "name": "Lärkfalk",
@@ -2096,11 +2046,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/f/f2/Eurasian_Hobby_%28Falco_subbuteo%29_%286045599673%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/91/FalcoSubbuteoIUCNver2019_2.png",
-            "https://upload.wikimedia.org/wikipedia/commons/0/0c/Falco_subbuteo_MHNT.ZOO.2010.11.105.6.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/a/a3/Falco_subbuteo_flying.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/f/f4/Hobby_%28Falco_subbuteo%29_%287%29.jpg"
-        ]
+        ],
+        "scientificName": "Falco subbuteo"
     },
     {
         "name": "Stenfalk",
@@ -2112,9 +2061,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/7/70/Falco_columbarius_%28Merlin%29_%285530094753%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/ee/Falco_columbarius_distribution_map.png",
-            "https://upload.wikimedia.org/wikipedia/commons/9/91/Faucon_%C3%A9merillon_MHNT.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/d/d6/Falco_columbarius_Male.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/1/1c/Falco_columbarius_PP.jpg"
+        ],
+        "scientificName": "Falco columbarius"
     },
     {
         "name": "Fiskgjuse",
@@ -2130,7 +2080,8 @@
             "https://upload.wikimedia.org/wikipedia/commons/9/93/Osprey_landing_in_the_nest_at_Camp_Echockotee.JPG",
             "https://upload.wikimedia.org/wikipedia/commons/5/5e/Osprey_mg_9605.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/a/ab/Pandion_haliaetus_EM1B0077_%2834890713986%29.jpg"
-        ]
+        ],
+        "scientificName": "Pandion haliaetus"
     },
     {
         "name": "Flamingo",
@@ -2146,7 +2097,8 @@
             "https://upload.wikimedia.org/wikipedia/commons/e/eb/American_Flamingo_-_Flamenco_%28Phoenicopterus_ruber%29_%2811854683776%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/9/9b/ChileanFlamingo2010.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/3/3c/Flamants_dans_le_parc_r%C3%A9gional_de_Camargue.jpg"
-        ]
+        ],
+        "scientificName": "Phoenicopteridae"
     },
     {
         "name": "Svarthuvad mås",
@@ -2159,10 +2111,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/a/a4/Larus_melanocephalus.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/3/36/Ichthyaetus_melanocephalus_%28juvenile%29%2C_Bilosarayska_kosa%2C_Ukraine_Ab_bird_018.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/bb/Ichthyaetus_melanocephalus_MHNT.ZOO.2010.11.130.3.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/c/cb/LarusMelanocephalus.png",
             "https://upload.wikimedia.org/wikipedia/commons/d/d1/Larus_melanocephalus02.jpg"
-        ]
+        ],
+        "scientificName": "Ichthyaetus melanocephalus"
     },
     {
         "name": "Medelhavstrut",
@@ -2178,7 +2129,8 @@
             "https://upload.wikimedia.org/wikipedia/commons/e/e8/2012-01-18_13-41-21_Spain_Canarias_Jand%C3%ADa.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/1/10/Gaivota_-_Parque_da_Cidade.JPG",
             "https://upload.wikimedia.org/wikipedia/commons/f/f5/Gaivota_-_Portos%C3%ADn-5.jpg"
-        ]
+        ],
+        "scientificName": "Larus michahellis"
     },
     {
         "name": "Rödhuvad dykand",
@@ -2191,10 +2143,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/5/50/Netta_rufina_%28Red-crested_Pochard%29_Male%2C_London_Wetland_Centre_-_Diliff.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/4/40/Female_Red-crested_Pochard_800.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/a/aa/NettaRufinaIUCNverz2018_2.png",
-            "https://upload.wikimedia.org/wikipedia/commons/0/09/Netta_rufina_-St_James%27s_Park%2C_London%2C_England_-duckling-8.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/c/c8/Netta_rufina_MHNT.ZOO.2010.11.20.2.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/b/ba/Anatidae_Netta_rufina_3.jpg"
+        ],
+        "scientificName": "Netta rufina"
     },
     {
         "name": "Marmorand",
@@ -2207,22 +2158,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/7/7a/Marmaronetta_angustirostris%2C_Clot-de-Galvany%2C_Alicante_7.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/f/f4/Marbled_Teal_%28Marmaronetta_angustirostris%29_%282%29.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/9/9b/Marbled_Teal_%28Marmaronetta_angustirostris%29_%283%29.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/1/1e/Marmaronetta_angustirostris_MHNT.ZOO.2010.11.18.5.jpg"
-        ]
-    },
-    {
-        "name": "Kopparand",
-        "difficulty": "hard",
-        "confusionSpecies": [
-            "Vigg",
-            "Kricka",
-            "Storskrake"
+            "https://upload.wikimedia.org/wikipedia/commons/9/9b/Marbled_Teal_%28Marmaronetta_angustirostris%29_%283%29.JPG"
         ],
-        "images": [
-            "https://upload.wikimedia.org/wikipedia/commons/e/e7/Blue-billed-duck.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/8e/Oxyura_australis_1.jpg"
-        ]
+        "scientificName": "Marmaronetta angustirostris"
     },
     {
         "name": "Praktejder",
@@ -2238,7 +2176,8 @@
             "https://upload.wikimedia.org/wikipedia/commons/8/8d/King_Eiders.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/a/a6/King_Eiders_and_freighter.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/3/31/Somateria_spectabilis%2C_Akranes_6.jpg"
-        ]
+        ],
+        "scientificName": "Somateria spectabilis"
     },
     {
         "name": "Svärta",
@@ -2250,11 +2189,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/2/20/Velvet_Scoter%2C_Eyebrook_Reservoir%2C_Leics_%28cropped%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/3/3e/MelanittaFuscaIUCNver2018_2.png",
-            "https://upload.wikimedia.org/wikipedia/commons/5/54/Melanitta_fusca_MHNT.ZOO.2010.11.28.3.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/0/05/Velvet_Scoter%2C_female%2C_Musselburgh.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/3/3a/Velvet_Scoter_from_the_Crossley_ID_Guide_Britain_and_Ireland.jpg"
-        ]
+        ],
+        "scientificName": "Melanitta fusca"
     },
     {
         "name": "Spansk kejsarörn",
@@ -2266,9 +2204,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/0/03/Aquila_adalberti_2014-02-08_1.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/7e/Aquila_adalberti_MHNT.ZOO.2010.11.93.5.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/a/a6/Aquila_adalberti_distr.PNG"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/0/03/07603_Spaanse_Keizerarend_Iberian_Imperial_Eagle.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/9/93/5159_%C3%81guila_imperial_y_pollo.jpg"
+        ],
+        "scientificName": "Aquila adalberti"
     },
     {
         "name": "Dvärgörn",
@@ -2281,10 +2220,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/0/07/Booted_Eagle_of_West_Bengal.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/8/89/AquilaPennata.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/1/19/AquilaPennata_nest.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/4/45/Distribution_of_Booted_Eagle_%28Hieraetus_pennatus%29.png",
-            "https://upload.wikimedia.org/wikipedia/commons/d/d5/Hieraaetus.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/1/15/Booted_Eagle_%28Hieraaetus_pennatus%29_%282821390977%29.jpg"
+        ],
+        "scientificName": "Hieraaetus pennatus"
     },
     {
         "name": "Hökörn",
@@ -2296,11 +2234,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/1/1d/Bonelli%27s_Eagle_eating_prey_-_Montsonis_-_Spain_MG_4737_%2825099366362%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/87/Aquila_fasciata_MHNT.ZOO.2010.11.81.2.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/f/f3/Bonelli%27s_Eagle_%28Aquila_fasciata%29-_juvenile_in_Kawal_WS%2C_AP_W_IMG_2158.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/94/Habichtsadler.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/f/f6/Hieraaetus_fasciatus_area.PNG"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/2/27/Aguila_perdicera.jpg"
+        ],
+        "scientificName": "Aquila fasciata"
     },
     {
         "name": "Ormörn",
@@ -2312,11 +2249,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/3/39/Circaetus_gallicus_01.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/1/18/Circaetus_gallicus_MHNT.ZOO.2010.11.87.5.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/0/09/Circaetus_gallicus_distribution_map.png",
             "https://upload.wikimedia.org/wikipedia/commons/0/02/Short-Toed_Snake_Eagle_%28Circaetus_gallicus%29_in_Kawal_WS%2C_AP_W_IMG_2266.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/1/1b/Short-toed_snake_eagle_in_its_nest.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/6/6f/Black-chested_snake-eagle_%28Circaetus_pectoralis%29.jpg"
+        ],
+        "scientificName": "Circaetus gallicus"
     },
     {
         "name": "Gåsgam",
@@ -2332,7 +2268,8 @@
             "https://upload.wikimedia.org/wikipedia/commons/c/c1/Buitres_leonados_%28Gyps_fulvus%29_3.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/1/18/Vulture_beak_sideview_A.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/f/f6/Gyps_fulvus_-Basque_Country-8.jpg"
-        ]
+        ],
+        "scientificName": "Gyps fulvus"
     },
     {
         "name": "Grågam",
@@ -2345,10 +2282,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/e/e5/Aegypius_monachus%2C_Catalan_Pyrenees%2C_Spain_S4E7599_%2824849630059%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/1/13/Aegypius_monachus%2C_Catalan_Pyrenees%2C_Spain_S4E7659_%2825191007486%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/c/c5/Aegypius_monachus_dis.PNG",
-            "https://upload.wikimedia.org/wikipedia/commons/4/44/Black_Vulture_in_flight.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/6/61/Vautour_moine_MHNT.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/4/44/Black_Vulture_in_flight.jpg"
+        ],
+        "scientificName": "Aegypius monachus"
     },
     {
         "name": "Lammgam",
@@ -2361,10 +2297,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/8/81/Bearded_Vulture_-_Catalan_Pyrenees_-_Spain_%2825098398432%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/2/21/Bartgeier_Gypaetus_barbatus_closeup2_Richard_Bartz.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/3/3b/Gypaetus-barbatus-bearded-vulture-0b.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/d/de/Gypaetus_barbatus_distr.png",
-            "https://upload.wikimedia.org/wikipedia/commons/7/78/Gypaetus_barbatus_hemachalanus_MHNT.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/3/3b/Gypaetus-barbatus-bearded-vulture-0b.jpg"
+        ],
+        "scientificName": "Gypaetus barbatus"
     },
     {
         "name": "Smutsgam",
@@ -2379,7 +2314,8 @@
             "https://upload.wikimedia.org/wikipedia/commons/9/9d/Egyptian_Vulture_%28Neophron_percnopterus%29_-_Flickr_-_Lip_Kee_%283%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/e/e1/Egyptian_Vulture_N.p.Ginginianus_Keoladeo_Ghana_National_Park_Bharatpur_Rajasthan_India_18.02.2013.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/b/b8/Neophron_percnopterus_-flight-8b.jpg"
-        ]
+        ],
+        "scientificName": "Neophron percnopterus"
     },
     {
         "name": "Brun glada",
@@ -2390,12 +2326,11 @@
             "Stare"
         ],
         "images": [
-            "https://upload.wikimedia.org/wikipedia/commons/e/e0/Black_Kite_%28Milvus_migrans%29-_Juveniles_at_nest_at_Palmyra_Palm_%28Borassus_flabillifer%29_in_Kolkata_I_IMG_1802.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/d/da/Milvus_migrans_-Kathmandu%2C_Nepal-444.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/c/c9/Milvus_migrans_MHNT.ZOO.2006.11.86.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/ed/Milvus_migrans_distr.png",
-            "https://upload.wikimedia.org/wikipedia/commons/2/2e/Milvus_migrans_head.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/2/2e/Milvus_migrans_head.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/a/ad/109_Black_kite_in_Jim_Corbett_National_Park_Photo_by_Giles_Laurent.jpg"
+        ],
+        "scientificName": "Milvus migrans"
     },
     {
         "name": "Röd glada",
@@ -2407,11 +2342,9 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/6/60/Red_Kite_-_Catalonia_-_Spain_MG_5333_%2824587338854%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/a/ae/Milmil_njg_980613.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/ed/Milvus_migrans_primary.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/3/31/Milvus_milvus_L%28ThKraft%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/3/3b/Milvus_milvus_MHNT.ZOO.2010.11.80.15.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/3/31/Milvus_milvus_L%28ThKraft%29.jpg"
+        ],
+        "scientificName": "Milvus milvus"
     },
     {
         "name": "Eleonorafalk",
@@ -2423,10 +2356,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/0/0c/Eleonorenfalke1.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/5f/Falco_eleonorae_MHNT.ZOO.2010.11.100.13.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/83/Falco_eleonorae_distr02.png",
-            "https://upload.wikimedia.org/wikipedia/commons/3/31/Falke_san_telmo.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/3/31/Falke_san_telmo.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/3/3e/El_Halc%C3%B3n_Eleonor.jpg"
+        ],
+        "scientificName": "Falco eleonorae"
     },
     {
         "name": "Aftonfalk",
@@ -2439,9 +2372,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/c/cc/Falco_vespertinus_2_%28Martin_Mecnarowski%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/e/e4/Falco_vespertinus.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/27/Falco_vespertinus_distr.png",
             "https://upload.wikimedia.org/wikipedia/commons/2/2c/Rotfu%C3%9Ffalke_Falco_vespertinus.jpg"
-        ]
+        ],
+        "scientificName": "Falco vespertinus"
     },
     {
         "name": "Rödfalk",
@@ -2454,10 +2387,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/0/07/Falco_naumanni-ku.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/f/f7/Falco_naumanni%2C_Israel_02.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/a/a5/Falco_naumanni_MHNT.ZOO.2010.11.104.2.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/72/Falco_naumanni_distribution.png",
             "https://upload.wikimedia.org/wikipedia/commons/f/f8/Falnau.jpg"
-        ]
+        ],
+        "scientificName": "Falco naumanni"
     },
     {
         "name": "Vit stork",
@@ -2470,10 +2402,10 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/5/5c/Ciconia_ciconia%28Gollibolli%294.JPG",
             "https://upload.wikimedia.org/wikipedia/commons/f/fb/Ciconia_ciconia_-_01.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/6/65/Cigogne_blanche_MHNT.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/e/e8/Ooievaar_in_het_Zwin.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/d/df/%D0%90%D0%B8%D1%81%D1%82%D1%8B_%D0%BD%D0%B0_%D0%B3%D0%BD%D0%B5%D0%B7%D0%B4%D0%B5_%28Ciconia_ciconia%29.jpg"
-        ]
+        ],
+        "scientificName": "Ciconia ciconia"
     },
     {
         "name": "Svart stork",
@@ -2486,10 +2418,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/8/80/Ciconia_nigra_1_%28Marek_Szczepanek%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/7/73/Black_Stork_%28Ciconia_nigra%29%2C_Skala_Kallonis%2C_Lesvos%2C_Greece%2C_11.04.2015_%2816730567553%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/22/Ciconia_nigra_Eurasian_Migration.png",
-            "https://upload.wikimedia.org/wikipedia/commons/0/0d/Ciconia_nigra_distr.png",
             "https://upload.wikimedia.org/wikipedia/commons/7/75/Nesting_Black_storks.jpg"
-        ]
+        ],
+        "scientificName": "Ciconia nigra"
     },
     {
         "name": "Silkeshäger",
@@ -2501,11 +2432,11 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/d/df/Little_Egret%2C_Egretta_garzetta_at_Rietvlei_Nature_Reserve%2C_Gauteng%2C_South_Africa_%2822167904273%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/87/Aigrette_garzette_MHNT.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/4/43/Birdsies.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/3/36/Egretta_garzetta_%28juvenile_s2%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/1/1a/Little_Egret_I_IMG_5376.jpg"
-        ]
+        ],
+        "scientificName": "Egretta garzetta"
     },
     {
         "name": "Ägretthäger",
@@ -2517,11 +2448,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/b/b1/Ardea_alba_-_Great_Egret%2C_Sivas_01-1_%28cropped%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/53/ArdeaAlbaIUCNver2019_1.png",
             "https://upload.wikimedia.org/wikipedia/commons/b/b6/Ardea_alba4.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/f/f7/Ardea_alba_melanorhynchos_MHNT.ZOO.2010.11.52.1.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/f/f7/Egretta_alba_India.jpg"
-        ]
+        ],
+        "scientificName": "Ardea alba"
     },
     {
         "name": "Kohäger",
@@ -2537,7 +2467,8 @@
             "https://upload.wikimedia.org/wikipedia/commons/9/9e/Carraceiro_%2849645988982%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/0/09/Cattle_egret_with_eggs_by_Bonnie_Gruenberg.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/1/1c/Gar%C3%A7a_Boieira_%28_Bubulcus_ibis_%29_%2848231625026%29.jpg"
-        ]
+        ],
+        "scientificName": "Bubulcus ibis"
     },
     {
         "name": "Purpurhäger",
@@ -2549,11 +2480,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/e/e6/Ardpur2_%28cropped%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/4/49/ArdeaPurpureaIUCNver2019_1.png",
             "https://upload.wikimedia.org/wikipedia/commons/d/d8/Ardea_purpurea_-Lake_Baringo%2C_Great_Rift_Valley%2C_Kenya_-adult_and_chicks-8.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/98/Ardea_purpurea_MWNH_0894.JPG",
             "https://upload.wikimedia.org/wikipedia/commons/b/b2/Purple_Heron_%28Ardea_purpurea%29_in_Kolkata_W_IMG_3352.jpg"
-        ]
+        ],
+        "scientificName": "Ardea purpurea"
     },
     {
         "name": "Natthäger",
@@ -2567,9 +2497,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/8/86/ONTARIO-00351_-_Black-crowned_Night-Heron_%2814656479040%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/b/be/Black-crowned_Night_Heron_%28Imm.%29_I_IMG_7687.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/1/15/Huairavo_Walking_In_The_Trees_%2898360487%29.jpeg",
-            "https://upload.wikimedia.org/wikipedia/commons/d/de/Nycticorax_nycticorax_MHNT.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/2/20/Savacu.jpg"
-        ]
+        ],
+        "scientificName": "Nycticorax nycticorax"
     },
     {
         "name": "Skedstork",
@@ -2583,9 +2513,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/b/bc/Eurasian_Spoonbill.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/5/54/3_spatole_bianche.JPG",
             "https://upload.wikimedia.org/wikipedia/commons/6/6c/Eurasian_Spoonbills_%28Platalea_leucorodia%29_adult_with_chick_%2820113295824%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b3/Platalea_leucorodia.PNG",
             "https://upload.wikimedia.org/wikipedia/commons/c/c4/Spoonbill_in_Holes_Bay_%288447960846%29.jpg"
-        ]
+        ],
+        "scientificName": "Platalea leucorodia"
     },
     {
         "name": "Styltlöpare",
@@ -2599,9 +2529,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/f/fc/Black_winged_Stilt_%28Immature%29_I_IMG_9021.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/3/3f/Black_winged_Stilt_I-_Kolkata_IMG_0400.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/a/a1/Echasse_1_sylvain_haye.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/d/d7/HimantopusHimantopusIUCN2019-3.png",
             "https://upload.wikimedia.org/wikipedia/commons/e/ee/Himantopus_himantopus_-_Pak_Thale.jpg"
-        ]
+        ],
+        "scientificName": "Himantopus himantopus"
     },
     {
         "name": "Skärfläcka",
@@ -2617,7 +2547,8 @@
             "https://upload.wikimedia.org/wikipedia/commons/3/38/Avocets_Take_Flight_%2844750702211%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/9/91/Kluut-2_%2828647969765%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/0/0f/Pied_Avocet%2C_Recurvirostra_avosetta_at_Marievale_Nature_Reserve%2C_Gauteng%2C_South_Africa_%2820846398108%29.jpg"
-        ]
+        ],
+        "scientificName": "Recurvirostra avosetta"
     },
     {
         "name": "Svartbent strandpipare",
@@ -2629,11 +2560,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/1/1e/Charadrius_alexandrinus_0711.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/a/ad/CharadriusAlexandrinusIUCNver2018_2.png",
-            "https://upload.wikimedia.org/wikipedia/commons/1/1a/Charadrius_alexandrinus_MHNT.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/6/60/Charadrius_alexandrinus_and_Charadrius_dealbatus_at_Tanjung_Tokong%2C_Malaysia.png",
-            "https://upload.wikimedia.org/wikipedia/commons/a/a5/Gravelot_%C3%A0_collier_interrompu_Salines_de_Thyna.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/7/72/Calidris_alba_at_Ocean_Beach%2C_San_Francisco%2C_California_-_20101116.jpg"
+        ],
+        "scientificName": "Charadrius alexandrinus"
     },
     {
         "name": "Ökentrumpetare",
@@ -2645,11 +2575,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/b/b1/Bucanetes_githagineus_-Salinas_de_Janubio%2C_Lanzarote%2C_Spain-8.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/23/Bucanetes_githagineus_amantum_224_Fuerteventura.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/6/69/Bucanetes_githagineus_map.png",
             "https://upload.wikimedia.org/wikipedia/commons/f/f0/Camachuelo_trompetero_%28Bucanetes_githagineus_amantum%29_%284794878652%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/5/5e/Trumpeter_Finches.jpg"
-        ]
+        ],
+        "scientificName": "Bucanetes githagineus"
     },
     {
         "name": "Sporrvipa",
@@ -2663,9 +2592,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/a/a7/P%C3%AEwiya_berre%C5%9F.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/d/dd/Flickr_-_don_macauley_-_Vanellus_spinosus.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/1/16/Spur-winged_lapwing_Vanellus_spinosus_2.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/52/Vanellus_spinosus_2.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/27/Vanellus_spinosus_MHNT.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/5/52/Vanellus_spinosus_2.jpg"
+        ],
+        "scientificName": "Vanellus spinosus"
     },
     {
         "name": "Stäppvipa",
@@ -2677,11 +2606,9 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/6/62/SociablePlover.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/95/Sociable_Lapwing_%28Vanellus_gregarius%29_%288079444215%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/71/VanellusGregariusIUCN.png",
-            "https://upload.wikimedia.org/wikipedia/commons/6/63/Vanellus_gregarius_MHNT.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/76/Vanelus_gregarius.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/9/95/Sociable_Lapwing_%28Vanellus_gregarius%29_%288079444215%29.jpg"
+        ],
+        "scientificName": "Vanellus gregarius"
     },
     {
         "name": "Sandlöpare",
@@ -2693,24 +2620,11 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/2/27/Calidris-alba-001.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b7/Arcticsanderling.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/c/c7/Calidris_alba.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/d/df/Calidris_alba_%28breeding_plumage%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/0/0d/SanderlingsRunningFromWavesCropped.jpg"
-        ]
-    },
-    {
-        "name": "Ökenlöpare",
-        "difficulty": "hard",
-        "confusionSpecies": [
-            "Sandlöpare",
-            "Rödbena",
-            "Grå flugsnappare"
         ],
-        "images": [
-            "https://upload.wikimedia.org/wikipedia/commons/2/26/Bronze-winged_Courser_%28Rhinoptilus_chalcopterus%29_%2813950665425%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/7f/Rhinoptilus2Keulemans.jpg"
-        ]
+        "scientificName": "Calidris alba"
     },
     {
         "name": "Klippduva",
@@ -2723,10 +2637,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/b/b7/Columba_livia_Baltasound_Shetland_1.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/4/43/Blue_Rock_Pigeon_%28Columba_livia%29_in_Kolkata_I_IMG_9762.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/ec/Blue_Rock_Pigeon_I4_IMG_3038.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/98/Columba_livia_1_day_old.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/c/ce/Columba_livia_22_days_old.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/5/5b/20201014_Columba_livia_03.jpg"
+        ],
+        "scientificName": "Columba livia"
     },
     {
         "name": "Turturduva",
@@ -2739,10 +2652,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/d/df/Turtle_Dove_%28Streptopelia_turtur%29_-_geograph.org.uk_-_667376.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/8/87/2006_1031turturduva0224.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/8/8b/European_Turtle_Dove_%28Streptopelia_turtur%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/0/0d/SophieAnderson_TheTurtleDoveSmall.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/2e/StreptopeliaTurturIUCN.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/8/8b/European_Turtle_Dove_%28Streptopelia_turtur%29.jpg"
+        ],
+        "scientificName": "Streptopelia turtur"
     },
     {
         "name": "Palmduva",
@@ -2755,8 +2667,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/0/09/Streptopelia_senegalensis_001.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/0/0a/Streptopelia_senegalensis.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/ef/Tourterelle_maill%C3%A9e_MHNT.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/7/79/Laughing-Dove.jpg"
+        ],
+        "scientificName": "Spilopelia senegalensis"
     },
     {
         "name": "Minervauggla",
@@ -2768,11 +2681,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/9/94/Athene_noctua_-_Little_owl_02.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/be/1drachmaowlfr.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/9/96/Athene_noctua_AM_pojdzka.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b2/Athene_noctua_vidalii_MHNT.ZOO.2010.11.156.1.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/8/81/Little_owl_arp.jpg"
-        ]
+        ],
+        "scientificName": "Athene noctua"
     },
     {
         "name": "Mellanspett",
@@ -2785,10 +2697,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/f/f5/Middle-spotted_Woodpecker_-_HungaryCS4E4424_%2816224259449%29_%28cropped%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/2/23/Dendrocopos_medius01.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/bb/Dendrocopos_medius_MHNT.ZOO.2010.11.164.13.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/5d/Dendrocopos_medius_distr.png",
-            "https://upload.wikimedia.org/wikipedia/commons/8/87/Habitat_des_Mittelspechtes_an_der_Schussen.JPG"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/d/d6/Dendrocopos_medius_%28Marek_Szczepanek%29_cut.jpg"
+        ],
+        "scientificName": "Dendrocoptes medius"
     },
     {
         "name": "Vitryggig hackspett",
@@ -2800,11 +2711,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/b/b6/Dendrocopos_leucotos_2.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/9a/Dendrocopos_leucotos_leucotos_MHNT.ZOO.2010.11.164.2.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/c/cb/Male_white-backed_woodpecker.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/0/02/White-backed_Woodpecker_Dendrocopos_leucotos_distribution_in_Europe_map.png",
-            "https://upload.wikimedia.org/wikipedia/commons/2/2c/White-backed_Woodpecker_Dendrocopos_leucotos_distribution_map.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/e/eb/Dendrocopos_leucotos.jpg"
+        ],
+        "scientificName": "Dendrocopos leucotos"
     },
     {
         "name": "Gråspett",
@@ -2817,10 +2727,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/e/e3/%D0%A1%D0%B5%D0%B4%D0%BE%D0%B9_%D0%B4%D1%8F%D1%82%D0%B5%D0%BB.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/b/be/Grey-headed_Woodpecker.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/94/Grey-headed_Woodpecker_-_Italy_S4E5692.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/4/4a/Grey-headed_Woodpecker_2.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/88/Picus_canus_-_Grauspecht.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/9/94/Grey-headed_Woodpecker_-_Italy_S4E5692.jpg"
+        ],
+        "scientificName": "Picus canus"
     },
     {
         "name": "Tretåig hackspett",
@@ -2834,9 +2743,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/7/76/Picoides_tridactylus%2C_Belarus_5.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/7/77/American_Three-toed_Woodpecker_-_Picoides_dorsalis_%28Male%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/e/ef/Picchio_tridattilo_%28Picoides_tridactylus%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/f/f9/Picoides_tridactylus_%28Armandas_Naud%C5%BEius%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/4/42/Picoides_tridactylus_MHNT.ZOO.2010.11.164.12.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/f/f9/Picoides_tridactylus_%28Armandas_Naud%C5%BEius%29.jpg"
+        ],
+        "scientificName": "Picoides tridactylus"
     },
     {
         "name": "Kalanderlärka",
@@ -2850,9 +2759,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/0/07/Melanocorypha_calandra.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/2/24/Berese.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/5/51/Berre%C5%9Fe.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/1/18/Calandra_Lark_-_Spain_S4E6068_%2816327393913%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b9/Calandrias_en_Invernada.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/1/18/Calandra_Lark_-_Spain_S4E6068_%2816327393913%29.jpg"
+        ],
+        "scientificName": "Melanocorypha calandra"
     },
     {
         "name": "Korttålärka",
@@ -2864,11 +2773,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/7/7c/Alondra.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/76/CalandrellaBrachydactylaIUCN2019_2.png",
             "https://upload.wikimedia.org/wikipedia/commons/c/ce/Calandrella_brachydactyla1.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/3/3e/Calandrella_brachydactyla_MHNT.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/9/93/Greater_Short-toed_Lark_-_Spain_S4E6223_%2816759765178%29.jpg"
-        ]
+        ],
+        "scientificName": "Calandrella brachydactyla"
     },
     {
         "name": "Tofslärka",
@@ -2880,11 +2788,11 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/0/04/Crested_Lark.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/4/4a/Bird_nest_beach_Rhodos_12.JPG",
             "https://upload.wikimedia.org/wikipedia/commons/8/84/Crested_Lark_%28Galerida_cristata%29_at_Sultanpur_I_Picture_118.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/8/82/Crested_lark_%28Galerida_cristata_brachyura%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/2/28/Crested_lark_%28Galerida_cristata_cristata%29_Hungary.jpg"
-        ]
+        ],
+        "scientificName": "Galerida cristata"
     },
     {
         "name": "Berglärka",
@@ -2897,8 +2805,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/9/9a/Eremophila_alpestris2.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/7/7b/Bergl%C3%A4rka_-_Horned_lark_-_%28Eremophila_alpestris%29_-_Ystad-2009.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/3/3d/Eremophila_alpestris_flava_MHNT.ZOO.2010.11.165.67.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/c/c1/Eremophila_alpestris_-_2021.jpg"
+        ],
+        "scientificName": "Eremophila alpestris"
     },
     {
         "name": "Fältpiplärka",
@@ -2910,11 +2819,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/f/f1/Tawny_pipit.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/8e/AnthusCampestrisIUCNver2019_1.png",
-            "https://upload.wikimedia.org/wikipedia/commons/1/13/AnthusCampestris_distribution.PNG",
             "https://upload.wikimedia.org/wikipedia/commons/0/0d/Anthus_campestris-3.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/c/c6/Anthus_campestris_MHNT_232_Youks-les-Bains_Alg%C3%A9rie.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/a/a7/AnthusCampestris_cropped.jpg"
+        ],
+        "scientificName": "Anthus campestris"
     },
     {
         "name": "Rödstrupig piplärka",
@@ -2926,11 +2834,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/7/75/Red-throated_Pipit.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/a/a5/AnthusCervinusIUCNver2019_1.png",
             "https://upload.wikimedia.org/wikipedia/commons/9/9f/Anthus_cervinus-ku.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/91/Anthus_cervinus2.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/50/Anthus_cervinus_MHNT.ZOO.2010.11.205.17.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/9/91/Anthus_cervinus2.jpg"
+        ],
+        "scientificName": "Anthus cervinus"
     },
     {
         "name": "Citronärla",
@@ -2944,9 +2851,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/9/99/Citrine_Wagtail_%28Motacilla_citreola%29_%2814343964296%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/e/ed/Citrine_Wagtail_%28Motacilla_citreola%29-_Breeding_Male_of_calcarata_race_at_Bharatpur_I_IMG_5752.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/4/4a/Citrine_wagtail_I_IMG_5467.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/1/1a/Citrine_wagtail_I_IMG_8326.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/89/MotacillaCitreolaIUCNver2019_1.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/1/1a/Citrine_wagtail_I_IMG_8326.jpg"
+        ],
+        "scientificName": "Motacilla citreola"
     },
     {
         "name": "Blåtrast",
@@ -2959,10 +2866,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/4/47/Blue_rock_thrush_%28male%29_at_Gamla_Nature_Reserve.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/0/08/Isohiodori_fem2.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/0/02/MonticolaSolitariusIUCNver2019_1.png",
-            "https://upload.wikimedia.org/wikipedia/commons/3/3c/Monticola_solitarius_NAUMANN.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/0/00/Monticola_solitarius_solitarius_MHNT.ZOO.2010.11.190.1.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/b/b1/Blauwe_rotslijster_-_blue_rock_thrush_-_Monticola_solitarius_-_Forum_Romanum.jpg"
+        ],
+        "scientificName": "Monticola solitarius"
     },
     {
         "name": "Stentrast",
@@ -2975,10 +2881,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/f/f0/Blue-capped_Rock-Thrush_-_Bhutan_S4E0886_%2816614723413%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/6/69/Common_Rock-Thrush_%28Monticola_saxatilis%29_f_%2846527244482%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/f/f9/Monsax.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/c/ce/MonticolaSaxatilisIUCNver2019_1.png",
-            "https://upload.wikimedia.org/wikipedia/commons/1/1d/Monticola_saxatilis_MHNT.ZOO.2010.11.190.5.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/f/f9/Monsax.jpg"
+        ],
+        "scientificName": "Monticola saxatilis"
     },
     {
         "name": "Svarthakad buskskvätta",
@@ -2992,7 +2897,8 @@
             "https://upload.wikimedia.org/wikipedia/commons/6/6e/Stonechat_%28Saxicola_rubicola%29_%2813%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/0/0d/Saxicola_rubicola_%2841368079371%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/a/ac/Saxicola_rubicola_-_European_stonechat%2C_Mersin_2016-11-19_01-4.jpg"
-        ]
+        ],
+        "scientificName": "Saxicola rubicola"
     },
     {
         "name": "Ökenstenskvätta",
@@ -3006,9 +2912,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/a/ae/Desert_Wheatear_%28Oenanthe_deserti%29_%2827449477276%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/f/fe/Desert_Wheatear_Male.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/c/c7/Desert_Wheatear_Oenanthe_deserti_by_Dr._Raju_Kasambe_DSCN9432.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/eb/Desert_wheatear_oenanthe_deserti.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/1/1d/OenantheDesertiIUCNver2019-3.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/e/eb/Desert_wheatear_oenanthe_deserti.jpg"
+        ],
+        "scientificName": "Oenanthe deserti"
     },
     {
         "name": "Isabellastenskvätta",
@@ -3022,9 +2928,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/2/2d/%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BA%D0%B0-%D0%BF%D0%BB%D1%8F%D1%81%D1%83%D0%BD%D1%8C%D1%8F_%D1%83_%D0%BD%D0%BE%D1%80%D1%8B_%D1%81_%D0%B4%D0%BE%D0%B1%D1%8B%D1%87%D0%B5%D0%B9.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/e/e0/Isabelline_Wheatear_%28Oenanthe_isabellina%29_%286786498564%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/7/71/Isabelline_Wheatear_-_male%2C_non-breeding_-_Flickr_-_Lip_Kee.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/9/9f/Oenanthe_isabellina_MHNT.ZOO.2010.11.190.20.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/5/59/%D0%96%D0%B5%D0%BB%D1%82%D0%BE%D1%80%D0%BE%D1%82%D1%8B%D0%B5_%D0%BF%D1%82%D0%B5%D0%BD%D1%86%D1%8B_%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D0%BA%D0%B8-%D0%BF%D0%BB%D1%8F%D1%81%D1%83%D0%BD%D1%8C%D0%B8_%D1%83_%D0%BD%D0%BE%D1%80%D1%8B.jpg"
-        ]
+        ],
+        "scientificName": "Oenanthe isabellina"
     },
     {
         "name": "Sydnäktergal",
@@ -3037,9 +2943,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/0/0c/Common_Nightingale_%28Luscinia_megarhynchos%29_%2825936816473%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/f/f2/Bilbil-Luscinia_megarhynchos.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/73/Luscinia_megarhynchos%2C_subspecies._Distribution_map.png",
-            "https://upload.wikimedia.org/wikipedia/commons/7/75/Luscinia_megarhynchos_MHNT_232_HdB_Bouzareah_Alg%C3%A9rie.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/1/1d/Common_Nightingale_%28Luscinia_megarhynchos%29_%2826473611651%29.jpg"
+        ],
+        "scientificName": "Luscinia megarhynchos"
     },
     {
         "name": "Sammetshätta",
@@ -3051,11 +2957,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/e/e1/Sardinian_Warbler.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/ed/Cuculus_canorus_canorus_MHNT.ZOO.2010.11.150.29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/2/2f/Curruca_Cabecinegra%2C_Sylvia_melanocephala._Leucogastra_%28%E2%99%80%29_%286736371943%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/0/09/Curruca_melanocephala_melanocephala_MHNT.ZOO.2010.11.197.3.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/2/2d/Samtkopf-Grasm%C3%BCcke.jpg"
-        ]
+        ],
+        "scientificName": "Curruca melanocephala"
     },
     {
         "name": "Provencesångare",
@@ -3071,7 +2976,8 @@
             "https://upload.wikimedia.org/wikipedia/commons/7/73/Dartford_Warbler_-_Arenzano_-_Italy_322_%2826073040874%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/4/47/Dartford_Warbler_-_Ligura_-_Italy_S4E3711_%2818675159154%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/1/17/Dartford_Warbler_1_%28cropped%29.jpg"
-        ]
+        ],
+        "scientificName": "Curruca undata"
     },
     {
         "name": "Ärtsångare",
@@ -3083,11 +2989,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/b/ba/Lesser_whitethroat_%2840735963543%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/79/Curruca_curruca_MHNT.ZOO.2010.11.196.47.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/7/7c/Lesser_Whitethroat_%28Sylvia_curruca%29_%2816909310840%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lesser_Whitethroat_%28Sylvia_curruca%29_%2823946189298%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/c/ce/Lesser_juvenile_white_throat_%28E%29_%289079425952%29.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lesser_Whitethroat_%28Sylvia_curruca%29_%2823946189298%29.jpg"
+        ],
+        "scientificName": "Curruca curruca"
     },
     {
         "name": "Trastsångare",
@@ -3099,11 +3004,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/b/b3/Drosselrohrs%C3%A4nger1ib.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/6/68/AcrocephalusArundinaceusIUCN2019_1.png",
-            "https://upload.wikimedia.org/wikipedia/commons/b/bc/Acrocephalus_arundinaceus_nest.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/1/14/Cuculus_canorus_canorus_MHNT.ZOO.2010.11.149.36.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/23/Great_Reed_Warbler_-_Hungary_S4E2170_%2817304653376%29.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/2/23/Great_Reed_Warbler_-_Hungary_S4E2170_%2817304653376%29.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/c/c0/Acrocephalus_arundinaceus%2C_Nederlands.jpg"
+        ],
+        "scientificName": "Acrocephalus arundinaceus"
     },
     {
         "name": "Flodsångare",
@@ -3116,25 +3020,25 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/d/de/Flodsangare.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/3/37/Krekelzanger-4_%2828363866640%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/8c/Locustella_fluviatilis_MHNT.ZOO.2010.11.195.29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/2/22/Schlagschwirl.jpg"
-        ]
+        ],
+        "scientificName": "Locustella fluviatilis"
     },
     {
-        "name": "Cettisångare",
-        "difficulty": "hard",
         "confusionSpecies": [
             "Gärdsmyg",
             "Rörsångare",
             "Sävsångare"
         ],
+        "difficulty": "hard",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/7/73/37-090505-cettis-warbler-at-Kalloni-east-river.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/f/f7/Cetti%27s_Warbler_%2819347567671%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/c/c7/Cetti%27s_Warbler_-_Adda_-_Italy_0001_%2816708163894%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/e3/Cettia_cetti_MHNT_232_RdN_Oued_Lucus_Maroc.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/b/b3/Cettia_cetti_Viladecans_1.jpg"
-        ]
+        ],
+        "name": "Sumpcettia",
+        "scientificName": "Cettia cetti"
     },
     {
         "name": "Sardinsk sångare",
@@ -3146,8 +3050,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/d/d2/Marmora%27s_Warbler_-_Sardinia_-_Italy_S4E1036.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/6/65/Cuculus_canorus_canorus_MHNT.ZOO.2010.11.150.36.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/3/37/Fauvette_sarde_Fejjet_errih014.jpg",
+            "https://inaturalist-open-data.s3.amazonaws.com/photos/432278800/medium.jpg"
+        ],
+        "scientificName": "Curruca sarda"
     },
     {
         "name": "Bergsångare",
@@ -3160,10 +3066,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/a/ad/Phylloscopus%2C_Tarn%2C_Midi-Pyr%C3%A9n%C3%A9es%2C_France.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/9/9c/2015-04-30_Western_Bonelli%27s_Warbler%2C_Grazalema%2C_Spain.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/70/Phylloscopus_bonelli_2.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/7c/Phylloscopus_bonelli_MHNT.ZOO.2010.11.195.11.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/58/Phylloscopus_bonelli_distribution_map.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/7/70/Phylloscopus_bonelli_2.jpg"
+        ],
+        "scientificName": "Phylloscopus bonelli"
     },
     {
         "name": "Balkansångare",
@@ -3174,24 +3079,11 @@
             "Lövsångare"
         ],
         "images": [
-            "https://upload.wikimedia.org/wikipedia/commons/c/cb/Eastern_Bonelli%27s_Warbler.jpg"
-        ]
-    },
-    {
-        "name": "Brandkronad kungsfågel",
-        "difficulty": "hard",
-        "confusionSpecies": [
-            "Kungsfågel",
-            "Gransångare",
-            "Ärtsångare"
+            "https://upload.wikimedia.org/wikipedia/commons/c/cb/Eastern_Bonelli%27s_Warbler.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/9/9c/2015-04-30_Western_Bonelli%27s_Warbler%2C_Grazalema%2C_Spain.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/7/7a/Bergfluiter-1_%2828541107912%29.jpg"
         ],
-        "images": [
-            "https://upload.wikimedia.org/wikipedia/commons/3/3b/Regulus_regulus_60North_cropped.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/0/0e/A_Natural_History_of_the_Nests_and_Eggs_of_British_Birds_-Goldcrest_-plate_132-cropped.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/d/df/Abies_alba_Skalit%C3%A9.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/0/0c/John_o%27Groats_lighthouse_fog_1.jpeg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/7a/Landsort2011_062.JPG"
-        ]
+        "scientificName": "Phylloscopus orientalis"
     },
     {
         "name": "Halsbandsflugsnappare",
@@ -3205,9 +3097,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/0/00/Collared_flycatcher_%28Ficedula_albicollis%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/f/f9/CollaredFlycatcher2010pl.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/7/70/Female_Collared_Flycatcher_%28Ficedula_torquata%29%2C_Park_Pa%C5%82acowy%2C_Bia%C5%82owie%C5%BCa%2C_Poland.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/e5/FicedulaAlbicollisIUCN2019-3.png",
             "https://upload.wikimedia.org/wikipedia/commons/b/b4/Ficedula_albicollis%2C_Bia%C5%82owie%C5%BCa_1.jpg"
-        ]
+        ],
+        "scientificName": "Ficedula albicollis"
     },
     {
         "name": "Azurmes",
@@ -3220,10 +3112,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/6/64/S%C3%BDkorka_azurov%C3%A1.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/e/e9/Azure_Tit_-_Cyanistes_cyanus.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/4/42/Azure_tit_by_Vincent_van_der_Spek.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/2c/Cyanistes_cyanus_cyanus_MHNT.ZOO.2010.11.181.16.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/c/c4/Cyanistes_cyanus_subspecies.ro.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/4/42/Azure_tit_by_Vincent_van_der_Spek.jpg"
+        ],
+        "scientificName": "Cyanistes cyanus"
     },
     {
         "name": "Spansk sparv",
@@ -3236,10 +3127,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/b/b2/Spanish_Sparrow_-_Pantelleria_-_Italy_2984_%2822203841614%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/3/39/Cotek_Eb%C3%BBr.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/e6/Passer_hispaniolensis_-Canary_Islands%2C_Spain_-female-8_%281%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b0/Passer_hispaniolensis_hispaniolensis_MHNT.ZOO.2010.11.208.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/6/60/Passer_hispaniolensis_nest_Lesbos.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/7/7d/Passer_Hispaniolensis_Male.JPG"
+        ],
+        "scientificName": "Passer hispaniolensis"
     },
     {
         "name": "Svarthuvad sparv",
@@ -3252,9 +3142,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/d/df/28-090504-black-headed-bunting-at-first-layby.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/2/22/Black-headed_Bunting_Emberiza_melanocephala_Female_by_Dr._Raju_Kasambe_DSCN9313_%282%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/eb/Black-headed_bunting_-_Zwartkopgors_-_Emberiza_melanocephala.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/d/d1/Emberiza_melanocephala_MHNT.ZOO.2010.11.218_Salonique.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/e/eb/Black-headed_bunting_-_Zwartkopgors_-_Emberiza_melanocephala.jpg"
+        ],
+        "scientificName": "Emberiza melanocephala"
     },
     {
         "name": "Kornsparv",
@@ -3267,10 +3157,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/5/57/Emberiza_calandra.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/6/6b/CornBunting02.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/88/EmberizaCalandraIUCN2018_2.png",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b1/Emberiza_calandra_MHNT.ZOO.2010.11.217_Chiach_Maroc-Naurois.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/59/Miliaria_calandra.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/5/57/Bruant_proyer_Ichkeul017.jpg"
+        ],
+        "scientificName": "Emberiza calandra"
     },
     {
         "name": "Vinterhämpling",
@@ -3282,11 +3171,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/b/b4/Carduelis_flavirostris_vogelartinfo_chris_romeiks_X7L0781.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/bf/LinariaFlavirostrisIUCNver2018_2.png",
-            "https://upload.wikimedia.org/wikipedia/commons/a/a1/Linaria_flavirostris_MHNT_223_Ecosse.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/6/61/Twite_%28Carduelis_flavirostris%29_%2837027068592%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/0/02/Twite_%28Carduelis_flavirostris%29_%2847642893501%29.jpg"
-        ]
+        ],
+        "scientificName": "Linaria flavirostris"
     },
     {
         "name": "Alpkråka",
@@ -3298,10 +3186,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/0/05/Alpenkr%C3%A4he-Pyrrhocorax.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/0/02/Chough_range_map.png",
-            "https://upload.wikimedia.org/wikipedia/commons/6/62/Pyrrhocorax_pyrrhocorax_MHNT.ZOO.2010.11.171.1.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/a/a7/Small_Sketch_of_Owl.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/9/9c/013_Wild_Alpine_chough_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/6/61/Alpendohle%2C_Pyrrhocorax_graculus_2.JPG"
+        ],
+        "scientificName": "Pyrrhocorax pyrrhocorax"
     },
     {
         "name": "Alpkaja",
@@ -3315,9 +3203,9 @@
             "https://upload.wikimedia.org/wikipedia/commons/0/0a/Pyrrhocorax_graculus_-_near_Gaumukh.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/a/a1/2017.01.20.-84-Paradiski-La_Plagne-Roche_de_Mio--Alpendohle.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/8/8c/2_Alpendohlen_%28Pyrrhocorax_graculus%29_IMG_7044.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/6/69/Alpine_Chough_%28Pyrrhocorax_graculus%29_%288%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/a/ac/Pyrrhocorax_graculus_graculus_MHNT.ZOO.2010.11.171.3.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/6/69/Alpine_Chough_%28Pyrrhocorax_graculus%29_%288%29.jpg"
+        ],
+        "scientificName": "Pyrrhocorax graculus"
     },
     {
         "name": "Blåskata",
@@ -3328,8 +3216,11 @@
             "Blåtrast"
         ],
         "images": [
-            "https://upload.wikimedia.org/wikipedia/commons/3/3b/Blauelester_donana.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/3/3b/Blauelester_donana.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/a/af/2021-03-08_Azure-winged_Magpie%2C_Zhengzhou%2C_Henan%2C_China_1.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/6/68/2021-03-08_Azure-winged_Magpie%2C_Zhengzhou%2C_Henan%2C_China_2.jpg"
+        ],
+        "scientificName": "Cyanopica"
     },
     {
         "name": "Alpseglare",
@@ -3341,11 +3232,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/8/84/Alpine_Swift_%284781590209%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/28/Alpensegler_world.png",
             "https://upload.wikimedia.org/wikipedia/commons/7/74/Alpine_Swift_Tachymarptis_melba_by_Dr._Raju_Kasambe_DSCN4851_%285%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/e4/TachymarptisMelbaIUCNver2018_2.png",
-            "https://upload.wikimedia.org/wikipedia/commons/6/60/Tachymarptis_melba_MHNT_ZOO_2010_11_159_RdN_Mekn%C3%A8s.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/8/85/Alphine_Swift_%28Tachymarptis_melba%29_%288079451273%29.jpg"
+        ],
+        "scientificName": "Tachymarptis melba"
     },
     {
         "name": "Klippsvala",
@@ -3357,11 +3247,10 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/9/9d/Ptyonoprogne_rupestris_-Europe-8.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/82/Ptyonoprogne_rupestris.png",
             "https://upload.wikimedia.org/wikipedia/commons/8/8d/Ptyonoprogne_rupestris-crop.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/82/Ptyonoprogne_rupestris.png",
             "https://upload.wikimedia.org/wikipedia/commons/6/66/Ptyonoprogne_rupestris_-Alcobaca%2C_Portugal_-perching_on_roof.jpg"
-        ]
+        ],
+        "scientificName": "Ptyonoprogne rupestris"
     },
     {
         "name": "Alpjärnsparv",
@@ -3374,10 +3263,9 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/6/6f/Alpenbraunelle_%28Prunella_collaris%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/7/71/Alpine_accentor.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/d/d1/PrunellaCollariusIUCN.png",
-            "https://upload.wikimedia.org/wikipedia/commons/7/7a/Prunella_collaris_collaris_MHNT.ZOO.2010.11.185.16.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/c/c0/Prunella_collaris_dist.png"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/2/26/Alpine_Accentor_%28Prunella_collaris%29_%2838235388336%29.jpg"
+        ],
+        "scientificName": "Prunella collaris"
     },
     {
         "name": "Klippnötväcka",
@@ -3389,10 +3277,9 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/0/0f/Sitta_neumayer_0.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/e6/Rocknuthatch.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/f/fd/SittaRupicola.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/7/73/Sitta_neumayer.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/a/a8/Sitta_neumayer_neumayer_MHNT.ZOO.2010.11.183.12.jpg"
-        ]
+            "https://upload.wikimedia.org/wikipedia/commons/0/09/Rotsklever_-_western_rock_nuthatch_-_Sitta_neumayer_03.jpg"
+        ],
+        "scientificName": "Sitta neumayer"
     }
 ]
