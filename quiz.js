@@ -491,12 +491,15 @@ function updateHighscoreList(elementId, highlightScore = null) {
         return;
     }
 
+    const diffNames = { easy: 'L', medium: 'N', hard: 'S', mixed: 'B' };
     list.innerHTML = highscores.map((hs, index) => {
         const isNew = highlightScore && hs.score === highlightScore;
+        const diff = diffNames[hs.difficulty] || '?';
+        const correct = hs.correct !== undefined ? hs.correct : '?';
         return `
             <li class="${isNew ? 'new-score' : ''}">
                 <span><span class="rank">${index + 1}.</span> ${hs.name}</span>
-                <span>${hs.score}</span>
+                <span>${correct}/10 [${diff}] ${hs.score}p</span>
             </li>
         `;
     }).join('');

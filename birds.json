@@ -1617,8 +1617,7 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/3/3b/Regulus_regulus_60North_cropped.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/7a/Landsort2011_062.JPG",
-            "https://upload.wikimedia.org/wikipedia/commons/4/4f/Breda_Grote_Kerk_Praalgraf_Engelbrecht_Atilius_Regulus_1.jpg"
+            "https://upload.wikimedia.org/wikipedia/commons/7/7a/Landsort2011_062.JPG"
         ],
         "scientificName": "Regulus regulus"
     },
@@ -2348,18 +2347,18 @@
         "scientificName": "Milvus milvus"
     },
     {
-        "name": "Eleonorafalk",
-        "difficulty": "hard",
         "confusionSpecies": [
             "Pilgrimsfalk",
             "Lärkfalk",
-            "Pilgrimsfalk"
+            "Aftonfalk"
         ],
+        "difficulty": "hard",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/0/0c/Eleonorenfalke1.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/3/31/Falke_san_telmo.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/3/3e/El_Halc%C3%B3n_Eleonor.jpg"
         ],
+        "name": "Eleonorafalk",
         "scientificName": "Falco eleonorae"
     },
     {
