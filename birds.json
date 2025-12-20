@@ -599,7 +599,6 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/c/c6/Great_Black-backed_Gull_Larus_marinus.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/f/f9/Birds_of_Sweden_2016_19.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/0/0f/Bruno_Liljefors_-_Havstrutar_1917.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/1/12/Great_black-backed_gull%2C_%28Larus_marinus%29_RWD1.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/6/69/Great_black-backed_gull%2C_%28Larus_marinus%29_RWD2.jpg"
         ],
@@ -1018,8 +1017,7 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/2/2f/Northern-Lapwing-Vanellus-vanellus.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/c/c4/Birds_of_Sweden_2016_45.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/e9/Keichwa_01.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/c/c2/Tofsvipa_%28Vanellus_vanellus%29_-_2017_-Ystad.jpg"
+            "https://upload.wikimedia.org/wikipedia/commons/e/e9/Keichwa_01.jpg"
         ],
         "scientificName": "Vanellus vanellus"
     },
@@ -1388,8 +1386,7 @@
         ],
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/f/fb/%D0%92%D0%BE%D1%81%D1%82%D0%BE%D1%87%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%BB%D0%BE%D0%B2%D0%B5%D0%B9_%28Luscinia_luscinia%29%2C_%D0%91%D0%B8%D1%82%D1%86%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D1%81.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/b8/Luscinia_luscinia_Biebrza_National_Park.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/a/a7/Bluethroat_%28Luscinia_svecica%29_at_Ichkeul_NP.jpg"
+            "https://upload.wikimedia.org/wikipedia/commons/b/b8/Luscinia_luscinia_Biebrza_National_Park.jpg"
         ],
         "scientificName": "Luscinia luscinia"
     },
@@ -2166,13 +2163,12 @@
         "scientificName": "Marmaronetta angustirostris"
     },
     {
-        "name": "Praktejder",
-        "difficulty": "medium",
         "confusionSpecies": [
             "Knipa",
-            "Marmorand",
-            "Kricka"
+            "Ejder",
+            "Svärta"
         ],
+        "difficulty": "medium",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/8/86/King_Eider_%28Somateria_spectabilis%29_%2813667616745%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/5/50/King_Eider_RWD.jpg",
@@ -2180,6 +2176,7 @@
             "https://upload.wikimedia.org/wikipedia/commons/a/a6/King_Eiders_and_freighter.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/3/31/Somateria_spectabilis%2C_Akranes_6.jpg"
         ],
+        "name": "Praktejder",
         "scientificName": "Somateria spectabilis"
     },
     {
@@ -2346,7 +2343,7 @@
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/6/60/Red_Kite_-_Catalonia_-_Spain_MG_5333_%2824587338854%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/3/31/Milvus_milvus_L%28ThKraft%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/2b/20191203_Milvus_migrans_govinda_0541_6421_DxO.jpg"
+            "https://images.unsplash.com/photo-1657322003326-4e629d872c0d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cmVkJTIwa2l0ZXxlbnwwfHwwfHx8MA%3D%3D"
         ],
         "scientificName": "Milvus milvus"
     },
@@ -3526,5 +3523,208 @@
             "https://upload.wikimedia.org/wikipedia/commons/0/05/Phylloscopus_inornatus_%28Yellow-browed_Warbler%29.jpg"
         ],
         "scientificName": "Phylloscopus inornatus"
+    },
+    {
+        "confusionSpecies": [
+            "Sångsvan",
+            "Knölsvan",
+            "Vitkindad gås"
+        ],
+        "difficulty": "hard",
+        "images": [
+            "https://upload.wikimedia.org/wikipedia/commons/4/4a/Cygnus_bewickii_01.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/6/63/Mindre_S%C3%A5ngsvan_Tundra_Swan_%2813041700415%29.jpg"
+        ],
+        "name": "Mindre sångsvan",
+        "scientificName": "Cygnus columbianus"
+    },
+    {
+        "name": "Havssula",
+        "difficulty": "medium",
+        "confusionSpecies": [
+            "Havstrut",
+            "Storlabb",
+            "Grålira"
+        ],
+        "images": [
+            "https://upload.wikimedia.org/wikipedia/commons/5/58/2015-06-22_Morus_bassanus_on_Bass_Rock_2.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/9/93/Basst%C3%B6lpel_Walsrode_Herbst_2014.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/f/ff/Fou_de_Bassan_%28Morus_bassanus%29_%28Ifremer_00564-67617_-_24192%29.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/5/50/Fou_de_Bassan_%28Morus_bassanus%29_%28Ifremer_00564-67617_-_24195%29.jpg"
+        ],
+        "scientificName": "Morus bassanus"
+    },
+    {
+        "name": "Storlabb",
+        "difficulty": "hard",
+        "confusionSpecies": [
+            "Bredstjärtad labb",
+            "Kustlabb",
+            "Havssula"
+        ],
+        "images": [
+            "https://upload.wikimedia.org/wikipedia/commons/6/64/GreatSkuaInWater.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/4/4c/Great_Skua_%28Stercorarius_skua%29_-_Her%C3%B8y%2C_Norway_2022-07-07_%2807%29.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/6/68/Great_Skua_%28Stercorarius_skua%29_-_Her%C3%B8y%2C_Norway_2022-07-07_%2809%29.jpg"
+        ],
+        "scientificName": "Stercorarius skua"
+    },
+    {
+        "name": "Kustlabb",
+        "difficulty": "hard",
+        "confusionSpecies": [
+            "Gråtrut",
+            "Fjällabb",
+            "Storlabb"
+        ],
+        "images": [
+            "https://upload.wikimedia.org/wikipedia/commons/1/18/Arctic_Skua_%28Stercorarius_parasiticus%29.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/c/c2/Arctic_Skua_%28_Stercorarius_parasiticus_%29_Juvenile_..._Bridlington_%2C_Yorkshire_%2853241356445%29.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/6/6a/Arctic_Skua_%28js%29_27.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/b/ba/Arctic_Skua_1.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/7/75/Arctic_Skua_2.jpg"
+        ],
+        "scientificName": "Stercorarius parasiticus"
+    },
+    {
+        "name": "Fjällabb",
+        "difficulty": "hard",
+        "confusionSpecies": [
+            "Kustlabb",
+            "Bredstjärtad labb",
+            "Storlabb"
+        ],
+        "images": [
+            "https://upload.wikimedia.org/wikipedia/commons/4/4c/Long-Tailed_Jaeger.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/c/ca/Long-tailed_Jaeger_imported_from_iNaturalist_photo_45425309_on_1_January_2024.jpg"
+        ],
+        "scientificName": "Stercorarius longicaudus"
+    },
+    {
+        "name": "Blåhake",
+        "difficulty": "easy",
+        "confusionSpecies": [
+            "Rödhake",
+            "Tajgablåstjärt",
+            "Stenskvätta"
+        ],
+        "images": [
+            "https://upload.wikimedia.org/wikipedia/commons/9/9c/Bluethroat1.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/b/b6/Bluethroat_%28Luscinia_svecica%29_bird.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/e/e8/Bluethroat_%28Luscinia_svecica_svecica%29_male_Oppdal.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/f/f2/Bluethroat_-_Luscinia_svecica_-_DSC00079.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/5/5d/Bluethroat_at_Navi_Mumbai_Wetlands.jpg"
+        ],
+        "scientificName": "Luscinia svecica"
+    },
+    {
+        "name": "Mindre flugsnappare",
+        "difficulty": "hard",
+        "confusionSpecies": [
+            "Rödhake",
+            "Rödstjärt",
+            "Tajgablåstjärt"
+        ],
+        "images": [
+            "https://upload.wikimedia.org/wikipedia/commons/b/bc/Ficedula_parva%2C_%C3%96land%2C_Sweden_1.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/c/c5/Ficedula_parva_-_Zwergschn%C3%A4pper_128458411.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/6/69/Ficedula_parva_237857642.jpg"
+        ],
+        "scientificName": "Ficedula parva"
+    },
+    {
+        "name": "Sommargylling",
+        "difficulty": "medium",
+        "confusionSpecies": [
+            "Gulsparv",
+            "Skogssnäppa",
+            "Dubbeltrast"
+        ],
+        "images": [
+            "https://upload.wikimedia.org/wikipedia/commons/3/3c/Eurasian_Golden_Oriole_%28Oriolus_oriolus%29_%288079432364%29.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/d/d6/Golden_Oriole_%28Oriolus_oriolus%29_%2818864666421%29.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/b/b0/Golden_Oriole_Oriolus_oriolus_%281%29_-_Flickr_-_gailhampshire.jpg"
+        ],
+        "scientificName": "Oriolus oriolus"
+    },
+    {
+        "name": "Dubbeltrast",
+        "difficulty": "medium",
+        "confusionSpecies": [
+            "Björktrast",
+            "Taltrast",
+            "Rödvingetrast"
+        ],
+        "images": [
+            "https://upload.wikimedia.org/wikipedia/commons/f/f5/081_Wild_Mistle_thrush_singing_in_autumn_at_Lake_Neuch%C3%A2tel_Photo_by_Giles_Laurent.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/4/48/2020-01-01_Mistle_Thrush_with_Rowan_berries%2C_Jesmond_Dene_1.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/5/5c/Mistle_Thrush_%28Turdus_viscivorus%29_%281%29.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/5/5f/Mistle_Thrush_%28Turdus_viscivorus%29_%282%29.jpg"
+        ],
+        "scientificName": "Turdus viscivorus"
+    },
+    {
+        "name": "Salskrake",
+        "difficulty": "medium",
+        "confusionSpecies": [
+            "Knipa",
+            "Ejder",
+            "Vigg"
+        ],
+        "images": [
+            "https://upload.wikimedia.org/wikipedia/commons/0/0e/Male_of_Mergellus_albellus_%28male%29.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/4/4a/Male_of_Mergellus_albellus_%28male_s2%29.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/3/34/MergellusAlbellusTakeOff.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/1/1d/MergellusAlbellusTakeOffv2.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/f/f3/Mergellus_albellus%2C_Killingworth_Lake%2C_Northumberland_1.jpg"
+        ],
+        "scientificName": "Mergellus albellus"
+    },
+    {
+        "name": "Bergand",
+        "difficulty": "hard",
+        "confusionSpecies": [
+            "Vigg",
+            "Knipa",
+            "Storskrake"
+        ],
+        "images": [
+            "https://upload.wikimedia.org/wikipedia/commons/4/42/2014-04-14_Aythya_marila%2C_female%2C_Killingworth_Lake%2C_Northumberland_01.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/d/d7/2014-04-14_Aythya_marila%2C_female%2C_Killingworth_Lake%2C_Northumberland_04.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/c/cc/2017-03-24_Aythya_marila%2C_male%2C_Killingworth_Lake%2C_Northumberland_01.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/b/ba/2017-03-24_Aythya_marila%2C_male%2C_Killingworth_Lake%2C_Northumberland_08.jpg"
+        ],
+        "scientificName": "Aythya marila"
+    },
+    {
+        "name": "Grålira",
+        "difficulty": "hard",
+        "confusionSpecies": [
+            "Mindre lira",
+            "Svartbrynad albatross",
+            "Havssula"
+        ],
+        "images": [
+            "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ardenna_grisea%2C_North_Sea_10_km_off_Northumberland_coast_5.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/d/df/CBNMS_-_Sooty_Shearwater_%28Puffinus_griseus%2C_Procellariidae%29.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/e/e2/Sooty_Shearwater.jpg"
+        ],
+        "scientificName": "Ardenna grisea"
+    },
+    {
+        "name": "Mindre lira",
+        "difficulty": "hard",
+        "confusionSpecies": [
+            "Grålira",
+            "Större lira",
+            "Klyktstjärtad stormsvala"
+        ],
+        "images": [
+            "https://upload.wikimedia.org/wikipedia/commons/5/53/136_-_MANX_SHEARWATER_%289-15-2918%29_MAS_pelagic_trip%2C_out_of_bar_harbor%2C_me_-12_%2842989404350%29.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/7/78/136_-_MANX_SHEARWATER_%289-15-2918%29_MAS_pelagic_trip%2C_out_of_bar_harbor%2C_me_-15_%2842989404060%29.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/e/ec/136_-_MANX_SHEARWATER_%289-15-2918%29_MAS_pelagic_trip%2C_out_of_bar_harbor%2C_me_-16_%2842989403670%29.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/b/ba/800%2CManx_shearwater.jpg"
+        ],
+        "scientificName": "Puffinus puffinus"
     }
 ]

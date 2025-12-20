@@ -15,6 +15,42 @@
         <!-- Start Screen -->
         <div class="screen active" id="start-screen">
             <div class="menu-box">
+                <div class="menu-title">═══ VÄLJ SVÅRIGHETSGRAD ═══</div>
+
+                <button class="menu-option" onclick="selectDifficulty('easy')">
+                    LÄTT
+                    <div class="mode-description">Mer tid, vanliga fåglar</div>
+                </button>
+
+                <button class="menu-option" onclick="selectDifficulty('medium')">
+                    NORMAL
+                    <div class="mode-description">Standard</div>
+                </button>
+
+                <button class="menu-option" onclick="selectDifficulty('hard')">
+                    SVÅR
+                    <div class="mode-description">Mindre tid, ovanliga arter</div>
+                </button>
+
+                <button class="menu-option" onclick="selectDifficulty('mixed')">
+                    BLANDAD
+                    <div class="mode-description">Alla svårighetsgrader</div>
+                </button>
+            </div>
+
+            <div class="menu-box">
+                <div class="menu-title">═══ HIGHSCORE ═══</div>
+                <ul class="highscore-list" id="menu-highscore">
+                    <li><span>Inga poäng ännu</span></li>
+                </ul>
+            </div>
+
+            <button class="sound-btn" id="sound-btn" onclick="toggleSound()">🔊 LJUD PÅ</button>
+        </div>
+
+        <!-- Mode Selection Screen -->
+        <div class="screen" id="mode-screen">
+            <div class="menu-box">
                 <div class="menu-title">═══ VÄLJ SPELLÄGE ═══</div>
 
                 <button class="menu-option" onclick="selectMode('multiple')">
@@ -32,28 +68,9 @@
                     <div class="mode-description">Både flerval och fritext</div>
                 </button>
 
-                <div class="menu-title" style="margin-top: 30px;">═══ SVÅRIGHETSGRAD ═══</div>
-
-                <div class="difficulty-selector">
-                    <button class="diff-btn active" onclick="selectDifficulty('easy', this)">LÄTT</button>
-                    <button class="diff-btn" onclick="selectDifficulty('medium', this)">NORMAL</button>
-                    <button class="diff-btn" onclick="selectDifficulty('hard', this)">SVÅR</button>
-                    <button class="diff-btn" onclick="selectDifficulty('mixed', this)">BLANDAD</button>
-                </div>
-
-                <div style="text-align: center; margin-top: 20px; font-size: 0.9em; color: #888;">
-                    LÄTT: Mer tid, vanliga fåglar<br>
-                    NORMAL: Standard<br>
-                    SVÅR: Mindre tid, ovanliga arter<br>
-                    BLANDAD: Alla svårighetsgrader
-                </div>
-            </div>
-
-            <div class="menu-box">
-                <div class="menu-title">═══ HIGHSCORE ═══</div>
-                <ul class="highscore-list" id="menu-highscore">
-                    <li><span>Inga poäng ännu</span></li>
-                </ul>
+                <button class="menu-option back-btn" onclick="goBack()">
+                    ◄ TILLBAKA
+                </button>
             </div>
         </div>
 
@@ -72,6 +89,7 @@
 
             <div class="bird-image-container">
                 <img class="bird-image" id="bird-image" src="" alt="Fågelbild">
+                <div class="feedback" id="feedback"></div>
             </div>
 
             <div class="options-container" id="options-container">
@@ -83,8 +101,6 @@
                 <br>
                 <button class="submit-btn" onclick="submitTextAnswer()">SVARA</button>
             </div>
-
-            <div class="feedback" id="feedback"></div>
 
             <div style="text-align: center;">
                 <button class="next-btn" id="next-btn" onclick="nextQuestion()">NÄSTA FRÅGA ►</button>

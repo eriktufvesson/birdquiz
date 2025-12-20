@@ -6,10 +6,11 @@ let correctAnswers = 0;
 let timer = 0;
 let timerInterval = null;
 let gameMode = 'multiple';
-let difficulty = 'easy';
+let difficulty = null;
 let questions = [];
 let answered = false;
 let questionStartTime = 0;
+let soundEnabled = localStorage.getItem('birdQuizSound') !== 'off';
 
 // Difficulty levels that are allowed for each game difficulty
 const allowedDifficulties = {
@@ -64,17 +65,24 @@ async function loadBirds() {
     }
 }
 
-// Select game mode
+// Select difficulty (first step)
+function selectDifficulty(diff) {
+    difficulty = diff;
+    document.getElementById('start-screen').classList.remove('active');
+    document.getElementById('mode-screen').classList.add('active');
+}
+
+// Select game mode (second step, starts the game)
 function selectMode(mode) {
     gameMode = mode;
+    document.getElementById('mode-screen').classList.remove('active');
     startGame();
 }
 
-// Select difficulty
-function selectDifficulty(diff, btn) {
-    difficulty = diff;
-    document.querySelectorAll('.diff-btn').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
+// Go back to difficulty selection
+function goBack() {
+    document.getElementById('mode-screen').classList.remove('active');
+    document.getElementById('start-screen').classList.add('active');
 }
 
 // Shuffle array
@@ -234,22 +242,20 @@ function normalizeString(str) {
 }
 
 // Check if answer is close enough (fuzzy match)
+// Returns: 'exact', 'close', or 'wrong'
 function isCloseMatch(input, correct) {
     const normalizedInput = normalizeString(input);
     const normalizedCorrect = normalizeString(correct);
 
     // Exact match
-    if (normalizedInput === normalizedCorrect) return true;
+    if (normalizedInput === normalizedCorrect) return 'exact';
 
-    // Check if input contains correct answer or vice versa
-    if (normalizedCorrect.includes(normalizedInput) && normalizedInput.length >= 3) return true;
-    if (normalizedInput.includes(normalizedCorrect)) return true;
-
-    // Levenshtein distance for typos
+    // Levenshtein distance for typos (allow ~20% errors)
     const distance = levenshteinDistance(normalizedInput, normalizedCorrect);
-    const threshold = Math.floor(normalizedCorrect.length * 0.3); // Allow 30% errors
+    const threshold = Math.max(1, Math.floor(normalizedCorrect.length * 0.2));
 
-    return distance <= threshold;
+    if (distance <= threshold) return 'close';
+    return 'wrong';
 }
 
 // Levenshtein distance
@@ -283,9 +289,17 @@ function checkAnswer(answer) {
     answered = true;
 
     const question = questions[currentQuestion];
-    const isCorrect = question.type === 'text'
-        ? isCloseMatch(answer, question.bird.name)
-        : answer === question.bird.name;
+
+    // For text input: 'exact', 'close', or 'wrong'
+    // For multiple choice: 'exact' or 'wrong'
+    let matchResult;
+    if (question.type === 'text') {
+        matchResult = isCloseMatch(answer, question.bird.name);
+    } else {
+        matchResult = answer === question.bird.name ? 'exact' : 'wrong';
+    }
+
+    const isCorrect = matchResult === 'exact' || matchResult === 'close';
 
     // Use the bird's difficulty for scoring, not the game difficulty
     const birdDifficulty = question.bird.difficulty;
@@ -294,8 +308,9 @@ function checkAnswer(answer) {
     const timeBonus = Math.max(0, Math.floor((timeLimit - timeTaken) * 10));
 
     const feedback = document.getElementById('feedback');
+    let delay;
 
-    if (isCorrect) {
+    if (matchResult === 'exact') {
         const basePoints = 100;
         const questionScore = Math.floor((basePoints + timeBonus) * pointsMultiplier[birdDifficulty]);
         score += questionScore;
@@ -304,10 +319,22 @@ function checkAnswer(answer) {
         feedback.textContent = `RÄTT! +${questionScore} POÄNG`;
         feedback.className = 'feedback correct';
         playSound('correct');
+        delay = 1000;
+    } else if (matchResult === 'close') {
+        const basePoints = 100;
+        const questionScore = Math.floor((basePoints + timeBonus) * pointsMultiplier[birdDifficulty]);
+        score += questionScore;
+        correctAnswers++;
+
+        feedback.textContent = `GODKÄNT! +${questionScore} POÄNG (${question.bird.name})`;
+        feedback.className = 'feedback correct';
+        playSound('correct');
+        delay = 3000;
     } else {
         feedback.textContent = `FEL! Det var: ${question.bird.name}`;
         feedback.className = 'feedback wrong';
         playSound('wrong');
+        delay = 3000;
     }
 
     // Update score display
@@ -326,8 +353,30 @@ function checkAnswer(answer) {
         });
     }
 
-    // Show next button
-    document.getElementById('next-btn').classList.add('visible');
+    // Show next button with countdown
+    const nextBtn = document.getElementById('next-btn');
+    nextBtn.classList.add('visible');
+
+    let secondsLeft = Math.ceil(delay / 1000);
+    nextBtn.textContent = `NÄSTA FRÅGA (${secondsLeft})`;
+
+    const countdownInterval = setInterval(() => {
+        secondsLeft--;
+        if (secondsLeft > 0) {
+            nextBtn.textContent = `NÄSTA FRÅGA (${secondsLeft})`;
+        } else {
+            clearInterval(countdownInterval);
+            nextBtn.textContent = 'NÄSTA FRÅGA ►';
+        }
+    }, 1000);
+
+    // Auto-advance
+    setTimeout(() => {
+        clearInterval(countdownInterval);
+        if (answered) {
+            nextQuestion();
+        }
+    }, delay);
 }
 
 // Submit text answer
@@ -461,8 +510,24 @@ function updateResultHighscore() {
     updateHighscoreList('result-highscore', score);
 }
 
+// Toggle sound
+function toggleSound() {
+    soundEnabled = !soundEnabled;
+    localStorage.setItem('birdQuizSound', soundEnabled ? 'on' : 'off');
+    updateSoundButton();
+}
+
+// Update sound button display
+function updateSoundButton() {
+    const btn = document.getElementById('sound-btn');
+    if (btn) {
+        btn.textContent = soundEnabled ? '🔊 LJUD PÅ' : '🔇 LJUD AV';
+    }
+}
+
 // Play sounds (simple beeps using Web Audio API)
 function playSound(type) {
+    if (!soundEnabled) return;
     try {
         const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
         const oscillator = audioCtx.createOscillator();
@@ -539,6 +604,7 @@ function playSound(type) {
 // Restart game
 function restartGame() {
     document.getElementById('results-screen').classList.remove('active');
+    document.getElementById('mode-screen').classList.remove('active');
     document.getElementById('start-screen').classList.add('active');
     updateMenuHighscore();
 }
@@ -546,3 +612,4 @@ function restartGame() {
 // Initialize
 createStars();
 loadBirds();
+updateSoundButton();
