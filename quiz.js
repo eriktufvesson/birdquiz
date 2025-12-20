@@ -625,3 +625,31 @@ function restartGame() {
 createStars();
 loadBirds();
 updateSoundButton();
+
+// Service Worker registration
+let newWorker;
+
+if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('/sw.js').then(reg => {
+        reg.addEventListener('updatefound', () => {
+            newWorker = reg.installing;
+            newWorker.addEventListener('statechange', () => {
+                if (newWorker.state === 'installed' && navigator.serviceWorker.controller) {
+                    // New version available
+                    document.getElementById('update-banner').classList.add('visible');
+                }
+            });
+        });
+    });
+
+    // Reload when new service worker takes over
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+        window.location.reload();
+    });
+}
+
+function updateApp() {
+    if (newWorker) {
+        newWorker.postMessage('skipWaiting');
+    }
+}
