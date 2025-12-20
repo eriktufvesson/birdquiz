@@ -621,6 +621,20 @@ function restartGame() {
     updateMenuHighscore();
 }
 
+// Zoom image
+function toggleZoom() {
+    const overlay = document.getElementById('zoom-overlay');
+    const zoomImg = document.getElementById('zoom-image');
+    const birdImg = document.getElementById('bird-image');
+
+    if (overlay.classList.contains('visible')) {
+        overlay.classList.remove('visible');
+    } else {
+        zoomImg.src = birdImg.src;
+        overlay.classList.add('visible');
+    }
+}
+
 // Initialize
 createStars();
 loadBirds();
@@ -630,7 +644,7 @@ updateSoundButton();
 let newWorker;
 
 if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js').then(reg => {
+    navigator.serviceWorker.register('./sw.js').then(reg => {
         reg.addEventListener('updatefound', () => {
             newWorker = reg.installing;
             newWorker.addEventListener('statechange', () => {

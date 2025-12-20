@@ -1,12 +1,12 @@
 const CACHE_NAME = 'fagelquiz-v1';
 const ASSETS = [
-  '/',
-  '/index.html',
-  '/styles.css',
-  '/quiz.js',
-  '/birds.json',
-  '/icon.svg',
-  '/manifest.json'
+  './',
+  './index.html',
+  './styles.css',
+  './quiz.js',
+  './birds.json',
+  './icon.svg',
+  './manifest.json'
 ];
 
 // Install - cache assets

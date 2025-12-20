@@ -2251,13 +2251,12 @@
         "scientificName": "Circaetus gallicus"
     },
     {
-        "name": "Gåsgam",
-        "difficulty": "easy",
         "confusionSpecies": [
             "Grågam",
             "Lammgam",
             "Smutsgam"
         ],
+        "difficulty": "medium",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/0/04/Eurasian_Griffons_-_Catalan_Pyrenees_-_Spain_MG_4180_%2825216946995%29.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/b/b9/2005.10.19_02_Buitre_Leonado.jpg",
@@ -2265,6 +2264,7 @@
             "https://upload.wikimedia.org/wikipedia/commons/1/18/Vulture_beak_sideview_A.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/f/f6/Gyps_fulvus_-Basque_Country-8.jpg"
         ],
+        "name": "Gåsgam",
         "scientificName": "Gyps fulvus"
     },
     {
@@ -3722,5 +3722,117 @@
             "https://upload.wikimedia.org/wikipedia/commons/b/ba/800%2CManx_shearwater.jpg"
         ],
         "scientificName": "Puffinus puffinus"
+    },
+    {
+        "name": "Kärrsnäppa",
+        "difficulty": "medium",
+        "confusionSpecies": [
+            "Grönbena",
+            "Kustsnäppa",
+            "Kustpipare"
+        ],
+        "images": [
+            "https://upload.wikimedia.org/wikipedia/commons/e/e1/Alpenstrandl%C3%A4ufer_%28calidris_alpina%29_-_Spiekeroog%2C_Nationalpark_nieders%C3%A4chsisches_Wattenmeer.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/d/d8/Calidris-alpina-001.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/6/62/Calidris-alpina-001_edit.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/e/e2/Calidris_alpina_%28foraging%29.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/6/6a/Calidris_alpina_-_Dunlin%2C_Mersin_2016-10-01_05-2.jpg"
+        ]
+    },
+    {
+        "name": "Drillsnäppa",
+        "difficulty": "medium",
+        "confusionSpecies": [
+            "Skogssnäppa",
+            "Grönbena",
+            "Småspov"
+        ],
+        "images": [
+            "https://upload.wikimedia.org/wikipedia/commons/4/47/Actitis_hypoleucos.006_-_Burela.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/b/b9/Actitis_hypoleucos.008_-_Burela.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/b/b4/Actitis_hypoleucos.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/e/eb/Actitis_hypoleucos_-_Common_Sandpiper_02.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/a/a7/Actitis_hypoleucos_-_Laem_Pak_Bia.jpg"
+        ]
+    },
+    {
+        "name": "Kustsnäppa",
+        "difficulty": "hard",
+        "confusionSpecies": [
+            "Spovsnäppa",
+            "Skärsnäppa",
+            "Kustpipare"
+        ],
+        "images": [
+            "https://upload.wikimedia.org/wikipedia/commons/3/38/Calidris_canutus%2C_Gij%C3%B3n%2C_Asturias.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/a/a9/Calidris_canutus%2C_Guadeloupe_1.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/9/9a/Calidris_canutus%2C_Guadeloupe_2.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/3/3f/Calidris_canutus_%28summer%29.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/1/1b/Calidris_canutus_-_Boat_Harbour.jpg"
+        ]
+    },
+    {
+        "name": "Kustpipare",
+        "difficulty": "hard",
+        "confusionSpecies": [
+            "Ljungpipare",
+            "Kustsnäppa",
+            "Sandlöpare"
+        ],
+        "images": [
+            "https://upload.wikimedia.org/wikipedia/commons/3/38/BBPlover_Scarborough_Marsh.png",
+            "https://upload.wikimedia.org/wikipedia/commons/0/07/Black-bellied_Plover_by_Tisha_Mukherjee_01.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/4/45/Black-bellied_Plover_by_Tisha_Mukherjee_02.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/b/b0/Black-bellied_Plover_by_Tisha_Mukherjee_04.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/7/79/Black-bellied_Plover_by_Tisha_Mukherjee_05.jpg"
+        ]
+    },
+    {
+        "name": "Småspov",
+        "difficulty": "hard",
+        "confusionSpecies": [
+            "Storspov",
+            "Myrspov",
+            "Tofsvipa"
+        ],
+        "images": [
+            "https://upload.wikimedia.org/wikipedia/commons/4/41/A_group_of_Eurasian_or_common_whimbrel_%28Numenius_phaeopus%29.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/f/f1/Eurasian_whimbrel_%28Numenius_phaeopus%29.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/2/2d/Eurasian_whimbrel_%28Numenius_phaeopus%29_in_Morocco.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/8/82/Eurasian_whimbrel_%28Numenius_phaeopus_islandicus%29.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/b/bf/Numenius_phaeopus_-_Yas.jpg"
+        ]
+    },
+    {
+        "name": "Myrspov",
+        "difficulty": "medium",
+        "confusionSpecies": [
+            "Rödspov",
+            "Småspov",
+            "Storspov"
+        ],
+        "images": [
+            "https://upload.wikimedia.org/wikipedia/commons/c/ca/Bar-tailed_Godwit.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/5/53/Bar-tailed_Godwit_%28Limosa_lapponica%29_%281%29.JPG",
+            "https://upload.wikimedia.org/wikipedia/commons/3/30/Bar-tailed_Godwit_%28Limosa_lapponica%29_%2811%29.JPG",
+            "https://upload.wikimedia.org/wikipedia/commons/e/ea/Bar-tailed_Godwit_%28Limosa_lapponica%29_%282%29.JPG",
+            "https://upload.wikimedia.org/wikipedia/commons/b/b6/Bar-tailed_Godwit_%28Limosa_lapponica%29_%286%29.JPG"
+        ]
+    },
+    {
+        "name": "Rödspov",
+        "difficulty": "medium",
+        "confusionSpecies": [
+            "Storspov",
+            "Rödhake",
+            "Myrspov"
+        ],
+        "images": [
+            "https://upload.wikimedia.org/wikipedia/commons/8/87/.00_2789_Uferschnepfe_%28Limosa_limosa%29.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/b/b3/.00_2861_Uferschnepfe_%28Limosa_limosa%29.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/0/08/Black-tailed_Godwit_%28Limosa_limosa%29.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/4/40/Black-tailed_Godwit_Uferschnepfe.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/5/58/Black-tailed_Godwit_by_Tisha_Mukherjee_01.jpg"
+        ]
     }
 ]

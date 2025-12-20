@@ -32,7 +32,7 @@
 
                 <button class="menu-option" onclick="selectDifficulty('easy')">
                     LÄTT
-                    <div class="mode-description">Mer tid, vanliga fåglar</div>
+                    <div class="mode-description">Vanliga fåglar</div>
                 </button>
 
                 <button class="menu-option" onclick="selectDifficulty('medium')">
@@ -42,7 +42,7 @@
 
                 <button class="menu-option" onclick="selectDifficulty('hard')">
                     SVÅR
-                    <div class="mode-description">Mindre tid, ovanliga arter</div>
+                    <div class="mode-description">Ovanliga arter</div>
                 </button>
 
                 <button class="menu-option" onclick="selectDifficulty('mixed')">
@@ -58,7 +58,7 @@
                 </ul>
             </div>
 
-            <button class="sound-btn" id="sound-btn" onclick="toggleSound()">🔊 LJUD PÅ</button>
+            <button class="sound-btn" id="sound-btn" onclick="toggleSound()">🔊 STÄNG AV LJUD</button>
         </div>
 
         <!-- Mode Selection Screen -->
@@ -100,9 +100,16 @@
                 <span class="question-type-badge difficulty-badge" id="difficulty-badge">LÄTT</span>
             </div>
 
-            <div class="bird-image-container">
+            <div class="bird-image-container" onclick="toggleZoom()">
                 <img class="bird-image" id="bird-image" src="" alt="Fågelbild">
                 <div class="feedback" id="feedback"></div>
+                <div class="zoom-hint">🔍</div>
+            </div>
+
+            <!-- Fullscreen zoom overlay -->
+            <div class="zoom-overlay" id="zoom-overlay" onclick="toggleZoom()">
+                <img class="zoom-image" id="zoom-image" src="" alt="Fågelbild">
+                <div class="zoom-close">✕ STÄNG</div>
             </div>
 
             <div class="options-container" id="options-container">
