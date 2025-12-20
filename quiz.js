@@ -310,9 +310,18 @@ function checkAnswer(answer) {
     const feedback = document.getElementById('feedback');
     let delay;
 
+    // Text answers get bonus: exact = 1.5x, close = 1.25x, multiple choice = 1x
+    const isTextQuestion = question.type === 'text';
+    let typeMultiplier = 1;
+    if (isTextQuestion && matchResult === 'exact') {
+        typeMultiplier = 1.5;
+    } else if (isTextQuestion && matchResult === 'close') {
+        typeMultiplier = 1.25;
+    }
+
     if (matchResult === 'exact') {
         const basePoints = 100;
-        const questionScore = Math.floor((basePoints + timeBonus) * pointsMultiplier[birdDifficulty]);
+        const questionScore = Math.floor((basePoints + timeBonus) * pointsMultiplier[birdDifficulty] * typeMultiplier);
         score += questionScore;
         correctAnswers++;
 
@@ -322,7 +331,7 @@ function checkAnswer(answer) {
         delay = 1000;
     } else if (matchResult === 'close') {
         const basePoints = 100;
-        const questionScore = Math.floor((basePoints + timeBonus) * pointsMultiplier[birdDifficulty]);
+        const questionScore = Math.floor((basePoints + timeBonus) * pointsMultiplier[birdDifficulty] * typeMultiplier);
         score += questionScore;
         correctAnswers++;
 
